@@ -69,6 +69,6 @@ Fixed version: [v1.0.0](https://github.com/xinyu3630-oss/acquisition-preferences
 
 Repository: [https://github.com/xinyu3630-oss/acquisition-preferences](https://github.com/xinyu3630-oss/acquisition-preferences).
 
-Code is licensed under MIT; data, figures and narrative documentation under CC BY 4.0, as specified above. No archival DOI has been assigned. The repository address can be used when preparing the manuscript data-availability statement; the documented missing-array/model boundaries still apply. Submission declarations remain separate.
+Code is licensed under MIT; data, figures and narrative documentation under CC BY 4.0, as specified above. The fixed v1.0.0 archive is available at [doi:10.5281/zenodo.24775089](https://doi.org/10.5281/zenodo.24775089). Cite this version-specific DOI for the released materials. The documented missing-array/model boundaries still apply. Submission declarations remain separate.
 
 Codex assisted with packaging, analysis entry points and documentation. Numerical outputs retain their source provenance and validation records. The manuscript's author-confirmed AI assistance statement remains separate.
