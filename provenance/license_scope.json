@@ -10,6 +10,14 @@
       "license": "MIT"
     },
     {
+      "path": ".zenodo.json",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "CITATION.cff",
+      "license": "CC-BY-4.0"
+    },
+    {
       "path": "LICENSE",
       "license": "license-notice"
     },

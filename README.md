@@ -1,6 +1,6 @@
 # Acquisition preferences reproducibility materials
 
-This public release candidate collects the experimental records, method code, analysis scripts and figures supporting the acquisition-preference study. It supports reanalysis of saved records. Full training has not been rerun as part of packaging.
+This public release collects the experimental records, method code, analysis scripts and figures supporting the acquisition-preference study. It supports reanalysis of saved records. Full training has not been rerun as part of packaging.
 
 ## Directory guide
 
@@ -64,6 +64,8 @@ The exact file assignment is in `provenance/license_scope.json`. Both licenses a
 When sharing CC BY material, credit Xinyu Wang, link to the license, provide the source location and indicate modifications as required by the license. For code reuse, retain the copyright and MIT license notices. Please also cite the associated publication when available; this academic request does not add a license restriction. No publication DOI is assigned in this package.
 
 ## Release status
+
+Fixed version: [v1.0.0](https://github.com/xinyu3630-oss/acquisition-preferences/releases/tag/v1.0.0). Citation metadata are in `CITATION.cff`; Zenodo metadata are in `.zenodo.json`. The Zenodo license category summarizes the separate licenses described above.
 
 Repository: [https://github.com/xinyu3630-oss/acquisition-preferences](https://github.com/xinyu3630-oss/acquisition-preferences).
 
