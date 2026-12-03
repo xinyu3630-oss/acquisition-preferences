@@ -1,0 +1,2770 @@
+[
+  {
+    "check": "E14 source hash: scripts/15_mujoco_budget_transfer.py",
+    "passed": true
+  },
+  {
+    "check": "E14 source hash: src/navlab/__init__.py",
+    "passed": true
+  },
+  {
+    "check": "E14 source hash: src/navlab/acquisition.py",
+    "passed": true
+  },
+  {
+    "check": "E14 source hash: src/navlab/data.py",
+    "passed": true
+  },
+  {
+    "check": "E14 source hash: src/navlab/env.py",
+    "passed": true
+  },
+  {
+    "check": "E14 source hash: src/navlab/evaluate.py",
+    "passed": true
+  },
+  {
+    "check": "E14 source hash: src/navlab/experiments.py",
+    "passed": true
+  },
+  {
+    "check": "E14 source hash: src/navlab/model.py",
+    "passed": true
+  },
+  {
+    "check": "E14 source hash: src/navlab/planner.py",
+    "passed": true
+  },
+  {
+    "check": "E14 source hash: src/navlab/train.py",
+    "passed": true
+  },
+  {
+    "check": "E14 source hash: src/navlab_mujoco/__init__.py",
+    "passed": true
+  },
+  {
+    "check": "E14 source hash: src/navlab_mujoco/data.py",
+    "passed": true
+  },
+  {
+    "check": "E14 source hash: src/navlab_mujoco/env.py",
+    "passed": true
+  },
+  {
+    "check": "E14 source hash: src/navlab_mujoco/evaluate.py",
+    "passed": true
+  },
+  {
+    "check": "E14 source hash: src/navlab_mujoco/expert.py",
+    "passed": true
+  },
+  {
+    "check": "E14 source hash: src/navlab_mujoco/pointmass_data.py",
+    "passed": true
+  },
+  {
+    "check": "E14 source hash: src/navlab_mujoco/pointmass_env.py",
+    "passed": true
+  },
+  {
+    "check": "E14 source hash: src/navlab_mujoco/pointmass_evaluate.py",
+    "passed": true
+  },
+  {
+    "check": "E14 source hash: src/navlab_mujoco/pointmass_expert.py",
+    "passed": true
+  },
+  {
+    "check": "E14 source hash: assets/mujoco/pointmass_obstacle.xml",
+    "passed": true
+  },
+  {
+    "check": "E14 source hash: assets/mujoco/reacher2d.xml",
+    "passed": true
+  },
+  {
+    "check": "E14 source hash: e14_runner",
+    "passed": true
+  },
+  {
+    "check": "E14 first-round configurations complete",
+    "passed": true
+  },
+  {
+    "check": "E14/60/100 six methods",
+    "passed": true
+  },
+  {
+    "check": "E14/60/100 common pool_obs_sha256",
+    "passed": true
+  },
+  {
+    "check": "E14/60/100 common pool_size",
+    "passed": true
+  },
+  {
+    "check": "E14/60/100 common density_bandwidth_squared",
+    "passed": true
+  },
+  {
+    "check": "E14/60/100 common speed_threshold",
+    "passed": true
+  },
+  {
+    "check": "E14/60/100 common logged pool_size",
+    "passed": true
+  },
+  {
+    "check": "E14/60/100 common logged pool_uncertainty_mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/100 common logged pool_novelty_mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/100 common logged pool_distance_mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/100 common logged pool_joint_speed_mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/100 common logged query_before",
+    "passed": true
+  },
+  {
+    "check": "E14/60/100 initial history count",
+    "passed": true
+  },
+  {
+    "check": "E14/60/100 complete first batch",
+    "passed": true
+  },
+  {
+    "check": "E14/60/100/coverage unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E14/60/100/coverage_random_filter unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E14/60/100/coverage_speed_cap unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E14/60/100/density_uncertainty unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E14/60/100/random unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E14/60/100/uncertainty unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E14/60/100 overlapping state diagnostics agree",
+    "passed": true
+  },
+  {
+    "check": "E14/60/100/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/100/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/100/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/100/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/100/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/100/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/100/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/100/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/100/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/100/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/100/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/100/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/101 six methods",
+    "passed": true
+  },
+  {
+    "check": "E14/60/101 common pool_obs_sha256",
+    "passed": true
+  },
+  {
+    "check": "E14/60/101 common pool_size",
+    "passed": true
+  },
+  {
+    "check": "E14/60/101 common density_bandwidth_squared",
+    "passed": true
+  },
+  {
+    "check": "E14/60/101 common speed_threshold",
+    "passed": true
+  },
+  {
+    "check": "E14/60/101 common logged pool_size",
+    "passed": true
+  },
+  {
+    "check": "E14/60/101 common logged pool_uncertainty_mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/101 common logged pool_novelty_mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/101 common logged pool_distance_mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/101 common logged pool_joint_speed_mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/101 common logged query_before",
+    "passed": true
+  },
+  {
+    "check": "E14/60/101 initial history count",
+    "passed": true
+  },
+  {
+    "check": "E14/60/101 complete first batch",
+    "passed": true
+  },
+  {
+    "check": "E14/60/101/coverage unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E14/60/101/coverage_random_filter unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E14/60/101/coverage_speed_cap unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E14/60/101/density_uncertainty unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E14/60/101/random unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E14/60/101/uncertainty unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E14/60/101 overlapping state diagnostics agree",
+    "passed": true
+  },
+  {
+    "check": "E14/60/101/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/101/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/101/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/101/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/101/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/101/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/101/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/101/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/101/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/101/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/101/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/101/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/102 six methods",
+    "passed": true
+  },
+  {
+    "check": "E14/60/102 common pool_obs_sha256",
+    "passed": true
+  },
+  {
+    "check": "E14/60/102 common pool_size",
+    "passed": true
+  },
+  {
+    "check": "E14/60/102 common density_bandwidth_squared",
+    "passed": true
+  },
+  {
+    "check": "E14/60/102 common speed_threshold",
+    "passed": true
+  },
+  {
+    "check": "E14/60/102 common logged pool_size",
+    "passed": true
+  },
+  {
+    "check": "E14/60/102 common logged pool_uncertainty_mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/102 common logged pool_novelty_mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/102 common logged pool_distance_mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/102 common logged pool_joint_speed_mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/102 common logged query_before",
+    "passed": true
+  },
+  {
+    "check": "E14/60/102 initial history count",
+    "passed": true
+  },
+  {
+    "check": "E14/60/102 complete first batch",
+    "passed": true
+  },
+  {
+    "check": "E14/60/102/coverage unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E14/60/102/coverage_random_filter unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E14/60/102/coverage_speed_cap unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E14/60/102/density_uncertainty unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E14/60/102/random unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E14/60/102/uncertainty unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E14/60/102 overlapping state diagnostics agree",
+    "passed": true
+  },
+  {
+    "check": "E14/60/102/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/102/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/102/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/102/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/102/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/102/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/102/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/102/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/102/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/102/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/102/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/102/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/103 six methods",
+    "passed": true
+  },
+  {
+    "check": "E14/60/103 common pool_obs_sha256",
+    "passed": true
+  },
+  {
+    "check": "E14/60/103 common pool_size",
+    "passed": true
+  },
+  {
+    "check": "E14/60/103 common density_bandwidth_squared",
+    "passed": true
+  },
+  {
+    "check": "E14/60/103 common speed_threshold",
+    "passed": true
+  },
+  {
+    "check": "E14/60/103 common logged pool_size",
+    "passed": true
+  },
+  {
+    "check": "E14/60/103 common logged pool_uncertainty_mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/103 common logged pool_novelty_mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/103 common logged pool_distance_mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/103 common logged pool_joint_speed_mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/103 common logged query_before",
+    "passed": true
+  },
+  {
+    "check": "E14/60/103 initial history count",
+    "passed": true
+  },
+  {
+    "check": "E14/60/103 complete first batch",
+    "passed": true
+  },
+  {
+    "check": "E14/60/103/coverage unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E14/60/103/coverage_random_filter unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E14/60/103/coverage_speed_cap unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E14/60/103/density_uncertainty unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E14/60/103/random unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E14/60/103/uncertainty unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E14/60/103 overlapping state diagnostics agree",
+    "passed": true
+  },
+  {
+    "check": "E14/60/103/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/103/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/103/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/103/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/103/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/103/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/103/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/103/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/103/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/103/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/103/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/103/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/104 six methods",
+    "passed": true
+  },
+  {
+    "check": "E14/60/104 common pool_obs_sha256",
+    "passed": true
+  },
+  {
+    "check": "E14/60/104 common pool_size",
+    "passed": true
+  },
+  {
+    "check": "E14/60/104 common density_bandwidth_squared",
+    "passed": true
+  },
+  {
+    "check": "E14/60/104 common speed_threshold",
+    "passed": true
+  },
+  {
+    "check": "E14/60/104 common logged pool_size",
+    "passed": true
+  },
+  {
+    "check": "E14/60/104 common logged pool_uncertainty_mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/104 common logged pool_novelty_mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/104 common logged pool_distance_mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/104 common logged pool_joint_speed_mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/104 common logged query_before",
+    "passed": true
+  },
+  {
+    "check": "E14/60/104 initial history count",
+    "passed": true
+  },
+  {
+    "check": "E14/60/104 complete first batch",
+    "passed": true
+  },
+  {
+    "check": "E14/60/104/coverage unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E14/60/104/coverage_random_filter unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E14/60/104/coverage_speed_cap unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E14/60/104/density_uncertainty unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E14/60/104/random unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E14/60/104/uncertainty unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E14/60/104 overlapping state diagnostics agree",
+    "passed": true
+  },
+  {
+    "check": "E14/60/104/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/104/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/104/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/104/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/104/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/104/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/104/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/104/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/104/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/104/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/104/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/104/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/105 six methods",
+    "passed": true
+  },
+  {
+    "check": "E14/60/105 common pool_obs_sha256",
+    "passed": true
+  },
+  {
+    "check": "E14/60/105 common pool_size",
+    "passed": true
+  },
+  {
+    "check": "E14/60/105 common density_bandwidth_squared",
+    "passed": true
+  },
+  {
+    "check": "E14/60/105 common speed_threshold",
+    "passed": true
+  },
+  {
+    "check": "E14/60/105 common logged pool_size",
+    "passed": true
+  },
+  {
+    "check": "E14/60/105 common logged pool_uncertainty_mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/105 common logged pool_novelty_mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/105 common logged pool_distance_mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/105 common logged pool_joint_speed_mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/105 common logged query_before",
+    "passed": true
+  },
+  {
+    "check": "E14/60/105 initial history count",
+    "passed": true
+  },
+  {
+    "check": "E14/60/105 complete first batch",
+    "passed": true
+  },
+  {
+    "check": "E14/60/105/coverage unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E14/60/105/coverage_random_filter unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E14/60/105/coverage_speed_cap unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E14/60/105/density_uncertainty unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E14/60/105/random unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E14/60/105/uncertainty unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E14/60/105 overlapping state diagnostics agree",
+    "passed": true
+  },
+  {
+    "check": "E14/60/105/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/105/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/105/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/105/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/105/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/105/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/105/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/105/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/105/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/105/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/105/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/105/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/106 six methods",
+    "passed": true
+  },
+  {
+    "check": "E14/60/106 common pool_obs_sha256",
+    "passed": true
+  },
+  {
+    "check": "E14/60/106 common pool_size",
+    "passed": true
+  },
+  {
+    "check": "E14/60/106 common density_bandwidth_squared",
+    "passed": true
+  },
+  {
+    "check": "E14/60/106 common speed_threshold",
+    "passed": true
+  },
+  {
+    "check": "E14/60/106 common logged pool_size",
+    "passed": true
+  },
+  {
+    "check": "E14/60/106 common logged pool_uncertainty_mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/106 common logged pool_novelty_mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/106 common logged pool_distance_mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/106 common logged pool_joint_speed_mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/106 common logged query_before",
+    "passed": true
+  },
+  {
+    "check": "E14/60/106 initial history count",
+    "passed": true
+  },
+  {
+    "check": "E14/60/106 complete first batch",
+    "passed": true
+  },
+  {
+    "check": "E14/60/106/coverage unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E14/60/106/coverage_random_filter unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E14/60/106/coverage_speed_cap unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E14/60/106/density_uncertainty unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E14/60/106/random unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E14/60/106/uncertainty unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E14/60/106 overlapping state diagnostics agree",
+    "passed": true
+  },
+  {
+    "check": "E14/60/106/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/106/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/106/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/106/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/106/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/106/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/106/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/106/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/106/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/106/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/106/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/106/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/107 six methods",
+    "passed": true
+  },
+  {
+    "check": "E14/60/107 common pool_obs_sha256",
+    "passed": true
+  },
+  {
+    "check": "E14/60/107 common pool_size",
+    "passed": true
+  },
+  {
+    "check": "E14/60/107 common density_bandwidth_squared",
+    "passed": true
+  },
+  {
+    "check": "E14/60/107 common speed_threshold",
+    "passed": true
+  },
+  {
+    "check": "E14/60/107 common logged pool_size",
+    "passed": true
+  },
+  {
+    "check": "E14/60/107 common logged pool_uncertainty_mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/107 common logged pool_novelty_mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/107 common logged pool_distance_mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/107 common logged pool_joint_speed_mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/107 common logged query_before",
+    "passed": true
+  },
+  {
+    "check": "E14/60/107 initial history count",
+    "passed": true
+  },
+  {
+    "check": "E14/60/107 complete first batch",
+    "passed": true
+  },
+  {
+    "check": "E14/60/107/coverage unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E14/60/107/coverage_random_filter unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E14/60/107/coverage_speed_cap unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E14/60/107/density_uncertainty unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E14/60/107/random unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E14/60/107/uncertainty unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E14/60/107 overlapping state diagnostics agree",
+    "passed": true
+  },
+  {
+    "check": "E14/60/107/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/107/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/107/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/107/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/107/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/107/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/107/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/107/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/107/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/107/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/107/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/107/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/108 six methods",
+    "passed": true
+  },
+  {
+    "check": "E14/60/108 common pool_obs_sha256",
+    "passed": true
+  },
+  {
+    "check": "E14/60/108 common pool_size",
+    "passed": true
+  },
+  {
+    "check": "E14/60/108 common density_bandwidth_squared",
+    "passed": true
+  },
+  {
+    "check": "E14/60/108 common speed_threshold",
+    "passed": true
+  },
+  {
+    "check": "E14/60/108 common logged pool_size",
+    "passed": true
+  },
+  {
+    "check": "E14/60/108 common logged pool_uncertainty_mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/108 common logged pool_novelty_mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/108 common logged pool_distance_mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/108 common logged pool_joint_speed_mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/108 common logged query_before",
+    "passed": true
+  },
+  {
+    "check": "E14/60/108 initial history count",
+    "passed": true
+  },
+  {
+    "check": "E14/60/108 complete first batch",
+    "passed": true
+  },
+  {
+    "check": "E14/60/108/coverage unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E14/60/108/coverage_random_filter unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E14/60/108/coverage_speed_cap unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E14/60/108/density_uncertainty unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E14/60/108/random unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E14/60/108/uncertainty unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E14/60/108 overlapping state diagnostics agree",
+    "passed": true
+  },
+  {
+    "check": "E14/60/108/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/108/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/108/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/108/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/108/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/108/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/108/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/108/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/108/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/108/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/108/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/108/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/109 six methods",
+    "passed": true
+  },
+  {
+    "check": "E14/60/109 common pool_obs_sha256",
+    "passed": true
+  },
+  {
+    "check": "E14/60/109 common pool_size",
+    "passed": true
+  },
+  {
+    "check": "E14/60/109 common density_bandwidth_squared",
+    "passed": true
+  },
+  {
+    "check": "E14/60/109 common speed_threshold",
+    "passed": true
+  },
+  {
+    "check": "E14/60/109 common logged pool_size",
+    "passed": true
+  },
+  {
+    "check": "E14/60/109 common logged pool_uncertainty_mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/109 common logged pool_novelty_mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/109 common logged pool_distance_mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/109 common logged pool_joint_speed_mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/109 common logged query_before",
+    "passed": true
+  },
+  {
+    "check": "E14/60/109 initial history count",
+    "passed": true
+  },
+  {
+    "check": "E14/60/109 complete first batch",
+    "passed": true
+  },
+  {
+    "check": "E14/60/109/coverage unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E14/60/109/coverage_random_filter unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E14/60/109/coverage_speed_cap unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E14/60/109/density_uncertainty unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E14/60/109/random unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E14/60/109/uncertainty unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E14/60/109 overlapping state diagnostics agree",
+    "passed": true
+  },
+  {
+    "check": "E14/60/109/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/109/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/109/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/109/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/109/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/109/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/109/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/109/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/109/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/109/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/109/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E14/60/109/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18 source hash: scripts/15_mujoco_budget_transfer.py",
+    "passed": true
+  },
+  {
+    "check": "E18 source hash: src/navlab/__init__.py",
+    "passed": true
+  },
+  {
+    "check": "E18 source hash: src/navlab/acquisition.py",
+    "passed": true
+  },
+  {
+    "check": "E18 source hash: src/navlab/data.py",
+    "passed": true
+  },
+  {
+    "check": "E18 source hash: src/navlab/env.py",
+    "passed": true
+  },
+  {
+    "check": "E18 source hash: src/navlab/evaluate.py",
+    "passed": true
+  },
+  {
+    "check": "E18 source hash: src/navlab/experiments.py",
+    "passed": true
+  },
+  {
+    "check": "E18 source hash: src/navlab/model.py",
+    "passed": true
+  },
+  {
+    "check": "E18 source hash: src/navlab/planner.py",
+    "passed": true
+  },
+  {
+    "check": "E18 source hash: src/navlab/train.py",
+    "passed": true
+  },
+  {
+    "check": "E18 source hash: src/navlab_mujoco/__init__.py",
+    "passed": true
+  },
+  {
+    "check": "E18 source hash: src/navlab_mujoco/data.py",
+    "passed": true
+  },
+  {
+    "check": "E18 source hash: src/navlab_mujoco/env.py",
+    "passed": true
+  },
+  {
+    "check": "E18 source hash: src/navlab_mujoco/evaluate.py",
+    "passed": true
+  },
+  {
+    "check": "E18 source hash: src/navlab_mujoco/expert.py",
+    "passed": true
+  },
+  {
+    "check": "E18 source hash: src/navlab_mujoco/pointmass_data.py",
+    "passed": true
+  },
+  {
+    "check": "E18 source hash: src/navlab_mujoco/pointmass_env.py",
+    "passed": true
+  },
+  {
+    "check": "E18 source hash: src/navlab_mujoco/pointmass_evaluate.py",
+    "passed": true
+  },
+  {
+    "check": "E18 source hash: src/navlab_mujoco/pointmass_expert.py",
+    "passed": true
+  },
+  {
+    "check": "E18 source hash: assets/mujoco/pointmass_obstacle.xml",
+    "passed": true
+  },
+  {
+    "check": "E18 source hash: assets/mujoco/reacher2d.xml",
+    "passed": true
+  },
+  {
+    "check": "E18 source hash: e14_runner",
+    "passed": true
+  },
+  {
+    "check": "E18 source hash: run_e18_frozen_confirmation.py",
+    "passed": true
+  },
+  {
+    "check": "E18 source hash: run_e16_closed_loop_epochs.py",
+    "passed": true
+  },
+  {
+    "check": "E18 source hash: analyze_e14.py",
+    "passed": true
+  },
+  {
+    "check": "E18 first-round configurations complete",
+    "passed": true
+  },
+  {
+    "check": "E18/120/300 six methods",
+    "passed": true
+  },
+  {
+    "check": "E18/120/300 common pool_obs_sha256",
+    "passed": true
+  },
+  {
+    "check": "E18/120/300 common pool_size",
+    "passed": true
+  },
+  {
+    "check": "E18/120/300 common density_bandwidth_squared",
+    "passed": true
+  },
+  {
+    "check": "E18/120/300 common speed_threshold",
+    "passed": true
+  },
+  {
+    "check": "E18/120/300 common logged pool_size",
+    "passed": true
+  },
+  {
+    "check": "E18/120/300 common logged pool_uncertainty_mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/300 common logged pool_novelty_mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/300 common logged pool_distance_mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/300 common logged pool_joint_speed_mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/300 common logged query_before",
+    "passed": true
+  },
+  {
+    "check": "E18/120/300 initial history count",
+    "passed": true
+  },
+  {
+    "check": "E18/120/300 complete first batch",
+    "passed": true
+  },
+  {
+    "check": "E18/120/300/coverage unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E18/120/300/coverage_random_filter unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E18/120/300/coverage_speed_cap unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E18/120/300/density_uncertainty unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E18/120/300/random unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E18/120/300/uncertainty unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E18/120/300 overlapping state diagnostics agree",
+    "passed": true
+  },
+  {
+    "check": "E18/120/300/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/300/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/300/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/300/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/300/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/300/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/300/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/300/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/300/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/300/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/300/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/300/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/301 six methods",
+    "passed": true
+  },
+  {
+    "check": "E18/120/301 common pool_obs_sha256",
+    "passed": true
+  },
+  {
+    "check": "E18/120/301 common pool_size",
+    "passed": true
+  },
+  {
+    "check": "E18/120/301 common density_bandwidth_squared",
+    "passed": true
+  },
+  {
+    "check": "E18/120/301 common speed_threshold",
+    "passed": true
+  },
+  {
+    "check": "E18/120/301 common logged pool_size",
+    "passed": true
+  },
+  {
+    "check": "E18/120/301 common logged pool_uncertainty_mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/301 common logged pool_novelty_mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/301 common logged pool_distance_mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/301 common logged pool_joint_speed_mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/301 common logged query_before",
+    "passed": true
+  },
+  {
+    "check": "E18/120/301 initial history count",
+    "passed": true
+  },
+  {
+    "check": "E18/120/301 complete first batch",
+    "passed": true
+  },
+  {
+    "check": "E18/120/301/coverage unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E18/120/301/coverage_random_filter unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E18/120/301/coverage_speed_cap unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E18/120/301/density_uncertainty unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E18/120/301/random unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E18/120/301/uncertainty unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E18/120/301 overlapping state diagnostics agree",
+    "passed": true
+  },
+  {
+    "check": "E18/120/301/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/301/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/301/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/301/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/301/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/301/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/301/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/301/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/301/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/301/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/301/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/301/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/302 six methods",
+    "passed": true
+  },
+  {
+    "check": "E18/120/302 common pool_obs_sha256",
+    "passed": true
+  },
+  {
+    "check": "E18/120/302 common pool_size",
+    "passed": true
+  },
+  {
+    "check": "E18/120/302 common density_bandwidth_squared",
+    "passed": true
+  },
+  {
+    "check": "E18/120/302 common speed_threshold",
+    "passed": true
+  },
+  {
+    "check": "E18/120/302 common logged pool_size",
+    "passed": true
+  },
+  {
+    "check": "E18/120/302 common logged pool_uncertainty_mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/302 common logged pool_novelty_mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/302 common logged pool_distance_mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/302 common logged pool_joint_speed_mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/302 common logged query_before",
+    "passed": true
+  },
+  {
+    "check": "E18/120/302 initial history count",
+    "passed": true
+  },
+  {
+    "check": "E18/120/302 complete first batch",
+    "passed": true
+  },
+  {
+    "check": "E18/120/302/coverage unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E18/120/302/coverage_random_filter unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E18/120/302/coverage_speed_cap unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E18/120/302/density_uncertainty unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E18/120/302/random unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E18/120/302/uncertainty unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E18/120/302 overlapping state diagnostics agree",
+    "passed": true
+  },
+  {
+    "check": "E18/120/302/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/302/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/302/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/302/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/302/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/302/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/302/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/302/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/302/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/302/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/302/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/302/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/303 six methods",
+    "passed": true
+  },
+  {
+    "check": "E18/120/303 common pool_obs_sha256",
+    "passed": true
+  },
+  {
+    "check": "E18/120/303 common pool_size",
+    "passed": true
+  },
+  {
+    "check": "E18/120/303 common density_bandwidth_squared",
+    "passed": true
+  },
+  {
+    "check": "E18/120/303 common speed_threshold",
+    "passed": true
+  },
+  {
+    "check": "E18/120/303 common logged pool_size",
+    "passed": true
+  },
+  {
+    "check": "E18/120/303 common logged pool_uncertainty_mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/303 common logged pool_novelty_mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/303 common logged pool_distance_mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/303 common logged pool_joint_speed_mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/303 common logged query_before",
+    "passed": true
+  },
+  {
+    "check": "E18/120/303 initial history count",
+    "passed": true
+  },
+  {
+    "check": "E18/120/303 complete first batch",
+    "passed": true
+  },
+  {
+    "check": "E18/120/303/coverage unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E18/120/303/coverage_random_filter unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E18/120/303/coverage_speed_cap unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E18/120/303/density_uncertainty unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E18/120/303/random unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E18/120/303/uncertainty unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E18/120/303 overlapping state diagnostics agree",
+    "passed": true
+  },
+  {
+    "check": "E18/120/303/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/303/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/303/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/303/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/303/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/303/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/303/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/303/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/303/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/303/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/303/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/303/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/304 six methods",
+    "passed": true
+  },
+  {
+    "check": "E18/120/304 common pool_obs_sha256",
+    "passed": true
+  },
+  {
+    "check": "E18/120/304 common pool_size",
+    "passed": true
+  },
+  {
+    "check": "E18/120/304 common density_bandwidth_squared",
+    "passed": true
+  },
+  {
+    "check": "E18/120/304 common speed_threshold",
+    "passed": true
+  },
+  {
+    "check": "E18/120/304 common logged pool_size",
+    "passed": true
+  },
+  {
+    "check": "E18/120/304 common logged pool_uncertainty_mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/304 common logged pool_novelty_mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/304 common logged pool_distance_mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/304 common logged pool_joint_speed_mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/304 common logged query_before",
+    "passed": true
+  },
+  {
+    "check": "E18/120/304 initial history count",
+    "passed": true
+  },
+  {
+    "check": "E18/120/304 complete first batch",
+    "passed": true
+  },
+  {
+    "check": "E18/120/304/coverage unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E18/120/304/coverage_random_filter unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E18/120/304/coverage_speed_cap unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E18/120/304/density_uncertainty unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E18/120/304/random unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E18/120/304/uncertainty unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E18/120/304 overlapping state diagnostics agree",
+    "passed": true
+  },
+  {
+    "check": "E18/120/304/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/304/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/304/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/304/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/304/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/304/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/304/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/304/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/304/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/304/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/304/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/120/304/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/300 six methods",
+    "passed": true
+  },
+  {
+    "check": "E18/240/300 common pool_obs_sha256",
+    "passed": true
+  },
+  {
+    "check": "E18/240/300 common pool_size",
+    "passed": true
+  },
+  {
+    "check": "E18/240/300 common density_bandwidth_squared",
+    "passed": true
+  },
+  {
+    "check": "E18/240/300 common speed_threshold",
+    "passed": true
+  },
+  {
+    "check": "E18/240/300 common logged pool_size",
+    "passed": true
+  },
+  {
+    "check": "E18/240/300 common logged pool_uncertainty_mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/300 common logged pool_novelty_mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/300 common logged pool_distance_mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/300 common logged pool_joint_speed_mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/300 common logged query_before",
+    "passed": true
+  },
+  {
+    "check": "E18/240/300 initial history count",
+    "passed": true
+  },
+  {
+    "check": "E18/240/300 complete first batch",
+    "passed": true
+  },
+  {
+    "check": "E18/240/300/coverage unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E18/240/300/coverage_random_filter unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E18/240/300/coverage_speed_cap unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E18/240/300/density_uncertainty unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E18/240/300/random unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E18/240/300/uncertainty unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E18/240/300 overlapping state diagnostics agree",
+    "passed": true
+  },
+  {
+    "check": "E18/240/300/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/300/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/300/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/300/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/300/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/300/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/300/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/300/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/300/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/300/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/300/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/300/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/301 six methods",
+    "passed": true
+  },
+  {
+    "check": "E18/240/301 common pool_obs_sha256",
+    "passed": true
+  },
+  {
+    "check": "E18/240/301 common pool_size",
+    "passed": true
+  },
+  {
+    "check": "E18/240/301 common density_bandwidth_squared",
+    "passed": true
+  },
+  {
+    "check": "E18/240/301 common speed_threshold",
+    "passed": true
+  },
+  {
+    "check": "E18/240/301 common logged pool_size",
+    "passed": true
+  },
+  {
+    "check": "E18/240/301 common logged pool_uncertainty_mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/301 common logged pool_novelty_mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/301 common logged pool_distance_mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/301 common logged pool_joint_speed_mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/301 common logged query_before",
+    "passed": true
+  },
+  {
+    "check": "E18/240/301 initial history count",
+    "passed": true
+  },
+  {
+    "check": "E18/240/301 complete first batch",
+    "passed": true
+  },
+  {
+    "check": "E18/240/301/coverage unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E18/240/301/coverage_random_filter unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E18/240/301/coverage_speed_cap unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E18/240/301/density_uncertainty unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E18/240/301/random unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E18/240/301/uncertainty unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E18/240/301 overlapping state diagnostics agree",
+    "passed": true
+  },
+  {
+    "check": "E18/240/301/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/301/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/301/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/301/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/301/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/301/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/301/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/301/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/301/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/301/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/301/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/301/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/302 six methods",
+    "passed": true
+  },
+  {
+    "check": "E18/240/302 common pool_obs_sha256",
+    "passed": true
+  },
+  {
+    "check": "E18/240/302 common pool_size",
+    "passed": true
+  },
+  {
+    "check": "E18/240/302 common density_bandwidth_squared",
+    "passed": true
+  },
+  {
+    "check": "E18/240/302 common speed_threshold",
+    "passed": true
+  },
+  {
+    "check": "E18/240/302 common logged pool_size",
+    "passed": true
+  },
+  {
+    "check": "E18/240/302 common logged pool_uncertainty_mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/302 common logged pool_novelty_mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/302 common logged pool_distance_mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/302 common logged pool_joint_speed_mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/302 common logged query_before",
+    "passed": true
+  },
+  {
+    "check": "E18/240/302 initial history count",
+    "passed": true
+  },
+  {
+    "check": "E18/240/302 complete first batch",
+    "passed": true
+  },
+  {
+    "check": "E18/240/302/coverage unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E18/240/302/coverage_random_filter unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E18/240/302/coverage_speed_cap unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E18/240/302/density_uncertainty unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E18/240/302/random unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E18/240/302/uncertainty unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E18/240/302 overlapping state diagnostics agree",
+    "passed": true
+  },
+  {
+    "check": "E18/240/302/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/302/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/302/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/302/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/302/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/302/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/302/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/302/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/302/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/302/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/302/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/302/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/303 six methods",
+    "passed": true
+  },
+  {
+    "check": "E18/240/303 common pool_obs_sha256",
+    "passed": true
+  },
+  {
+    "check": "E18/240/303 common pool_size",
+    "passed": true
+  },
+  {
+    "check": "E18/240/303 common density_bandwidth_squared",
+    "passed": true
+  },
+  {
+    "check": "E18/240/303 common speed_threshold",
+    "passed": true
+  },
+  {
+    "check": "E18/240/303 common logged pool_size",
+    "passed": true
+  },
+  {
+    "check": "E18/240/303 common logged pool_uncertainty_mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/303 common logged pool_novelty_mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/303 common logged pool_distance_mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/303 common logged pool_joint_speed_mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/303 common logged query_before",
+    "passed": true
+  },
+  {
+    "check": "E18/240/303 initial history count",
+    "passed": true
+  },
+  {
+    "check": "E18/240/303 complete first batch",
+    "passed": true
+  },
+  {
+    "check": "E18/240/303/coverage unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E18/240/303/coverage_random_filter unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E18/240/303/coverage_speed_cap unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E18/240/303/density_uncertainty unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E18/240/303/random unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E18/240/303/uncertainty unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E18/240/303 overlapping state diagnostics agree",
+    "passed": true
+  },
+  {
+    "check": "E18/240/303/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/303/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/303/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/303/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/303/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/303/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/303/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/303/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/303/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/303/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/303/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/303/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/304 six methods",
+    "passed": true
+  },
+  {
+    "check": "E18/240/304 common pool_obs_sha256",
+    "passed": true
+  },
+  {
+    "check": "E18/240/304 common pool_size",
+    "passed": true
+  },
+  {
+    "check": "E18/240/304 common density_bandwidth_squared",
+    "passed": true
+  },
+  {
+    "check": "E18/240/304 common speed_threshold",
+    "passed": true
+  },
+  {
+    "check": "E18/240/304 common logged pool_size",
+    "passed": true
+  },
+  {
+    "check": "E18/240/304 common logged pool_uncertainty_mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/304 common logged pool_novelty_mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/304 common logged pool_distance_mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/304 common logged pool_joint_speed_mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/304 common logged query_before",
+    "passed": true
+  },
+  {
+    "check": "E18/240/304 initial history count",
+    "passed": true
+  },
+  {
+    "check": "E18/240/304 complete first batch",
+    "passed": true
+  },
+  {
+    "check": "E18/240/304/coverage unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E18/240/304/coverage_random_filter unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E18/240/304/coverage_speed_cap unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E18/240/304/density_uncertainty unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E18/240/304/random unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E18/240/304/uncertainty unique valid indices",
+    "passed": true
+  },
+  {
+    "check": "E18/240/304 overlapping state diagnostics agree",
+    "passed": true
+  },
+  {
+    "check": "E18/240/304/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/304/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/304/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/304/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/304/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/304/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/304/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/304/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/304/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/304/joint_speed positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/304/distance_to_target positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "E18/240/304/selected_novelty positive pool mean",
+    "passed": true
+  },
+  {
+    "check": "20 within-cohort seed-duration common-pool groups",
+    "passed": true
+  },
+  {
+    "check": "no first-pool reconstruction from union of selected-state diagnostics",
+    "passed": true
+  },
+  {
+    "check": "no original file changed",
+    "passed": true
+  }
+]

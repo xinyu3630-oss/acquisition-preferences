@@ -1,0 +1,627 @@
+[
+  {
+    "check": "E14/60 raw validation",
+    "pass": true,
+    "detail": "18000 episode rows; labels, seed-scene grid, selected indices, cache calls, caps"
+  },
+  {
+    "check": "E14 means/sample-SD",
+    "pass": true,
+    "detail": "9.71445146547012e-17"
+  },
+  {
+    "check": "E14 selection seed-first summaries",
+    "pass": true,
+    "detail": "4.440892098500626e-16"
+  },
+  {
+    "check": "E14 ALL paired bootstrap contrasts",
+    "pass": true,
+    "detail": "42 rows; max abs delta 9.8879238130678e-17"
+  },
+  {
+    "check": "E14 source hash scripts/15_mujoco_budget_transfer.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E14 source hash src/navlab/__init__.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E14 source hash src/navlab/acquisition.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E14 source hash src/navlab/data.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E14 source hash src/navlab/env.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E14 source hash src/navlab/evaluate.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E14 source hash src/navlab/experiments.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E14 source hash src/navlab/model.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E14 source hash src/navlab/planner.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E14 source hash src/navlab/train.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E14 source hash src/navlab_mujoco/__init__.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E14 source hash src/navlab_mujoco/data.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E14 source hash src/navlab_mujoco/env.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E14 source hash src/navlab_mujoco/evaluate.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E14 source hash src/navlab_mujoco/expert.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E14 source hash src/navlab_mujoco/pointmass_data.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E14 source hash src/navlab_mujoco/pointmass_env.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E14 source hash src/navlab_mujoco/pointmass_evaluate.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E14 source hash src/navlab_mujoco/pointmass_expert.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E14 source hash assets/mujoco/pointmass_obstacle.xml",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E14 source hash assets/mujoco/reacher2d.xml",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E14 source hash e14_runner",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E16/60 raw validation",
+    "pass": true,
+    "detail": "5400 episode rows; labels, seed-scene grid, selected indices, cache calls, caps"
+  },
+  {
+    "check": "E16/120 raw validation",
+    "pass": true,
+    "detail": "5400 episode rows; labels, seed-scene grid, selected indices, cache calls, caps"
+  },
+  {
+    "check": "E16 means/sample-SD",
+    "pass": true,
+    "detail": "1.1102230246251565e-16"
+  },
+  {
+    "check": "E16 selection seed-first summaries",
+    "pass": true,
+    "detail": "4.440892098500626e-16"
+  },
+  {
+    "check": "E16 ALL paired bootstrap contrasts",
+    "pass": true,
+    "detail": "162 rows; max abs delta 9.974659986866641e-17"
+  },
+  {
+    "check": "E16 source hash scripts/15_mujoco_budget_transfer.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E16 source hash src/navlab/__init__.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E16 source hash src/navlab/acquisition.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E16 source hash src/navlab/data.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E16 source hash src/navlab/env.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E16 source hash src/navlab/evaluate.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E16 source hash src/navlab/experiments.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E16 source hash src/navlab/model.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E16 source hash src/navlab/planner.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E16 source hash src/navlab/train.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E16 source hash src/navlab_mujoco/__init__.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E16 source hash src/navlab_mujoco/data.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E16 source hash src/navlab_mujoco/env.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E16 source hash src/navlab_mujoco/evaluate.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E16 source hash src/navlab_mujoco/expert.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E16 source hash src/navlab_mujoco/pointmass_data.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E16 source hash src/navlab_mujoco/pointmass_env.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E16 source hash src/navlab_mujoco/pointmass_evaluate.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E16 source hash src/navlab_mujoco/pointmass_expert.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E16 source hash assets/mujoco/pointmass_obstacle.xml",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E16 source hash assets/mujoco/reacher2d.xml",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E16 source hash e14_runner",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E16 source hash run_e16_closed_loop_epochs.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E16 source hash analyze_e14.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E17/120 raw validation",
+    "pass": true,
+    "detail": "5400 episode rows; labels, seed-scene grid, selected indices, cache calls, caps"
+  },
+  {
+    "check": "E17/240 raw validation",
+    "pass": true,
+    "detail": "5400 episode rows; labels, seed-scene grid, selected indices, cache calls, caps"
+  },
+  {
+    "check": "E17 means/sample-SD",
+    "pass": true,
+    "detail": "1.1102230246251565e-16"
+  },
+  {
+    "check": "E17 selection seed-first summaries",
+    "pass": true,
+    "detail": "4.440892098500626e-16"
+  },
+  {
+    "check": "E17 ALL paired bootstrap contrasts",
+    "pass": true,
+    "detail": "162 rows; max abs delta 9.93129189996722e-17"
+  },
+  {
+    "check": "E17 source hash scripts/15_mujoco_budget_transfer.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E17 source hash src/navlab/__init__.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E17 source hash src/navlab/acquisition.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E17 source hash src/navlab/data.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E17 source hash src/navlab/env.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E17 source hash src/navlab/evaluate.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E17 source hash src/navlab/experiments.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E17 source hash src/navlab/model.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E17 source hash src/navlab/planner.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E17 source hash src/navlab/train.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E17 source hash src/navlab_mujoco/__init__.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E17 source hash src/navlab_mujoco/data.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E17 source hash src/navlab_mujoco/env.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E17 source hash src/navlab_mujoco/evaluate.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E17 source hash src/navlab_mujoco/expert.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E17 source hash src/navlab_mujoco/pointmass_data.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E17 source hash src/navlab_mujoco/pointmass_env.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E17 source hash src/navlab_mujoco/pointmass_evaluate.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E17 source hash src/navlab_mujoco/pointmass_expert.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E17 source hash assets/mujoco/pointmass_obstacle.xml",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E17 source hash assets/mujoco/reacher2d.xml",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E17 source hash e14_runner",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E17 source hash run_e17_epochs240.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E17 source hash run_e16_closed_loop_epochs.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E17 source hash analyze_e14.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E18/120 raw validation",
+    "pass": true,
+    "detail": "9000 episode rows; labels, seed-scene grid, selected indices, cache calls, caps"
+  },
+  {
+    "check": "E18/240 raw validation",
+    "pass": true,
+    "detail": "9000 episode rows; labels, seed-scene grid, selected indices, cache calls, caps"
+  },
+  {
+    "check": "E18 means/sample-SD",
+    "pass": true,
+    "detail": "9.71445146547012e-17"
+  },
+  {
+    "check": "E18 selection seed-first summaries",
+    "pass": true,
+    "detail": "4.440892098500626e-16"
+  },
+  {
+    "check": "E18 ALL paired bootstrap contrasts",
+    "pass": true,
+    "detail": "162 rows; max abs delta 9.8879238130678e-17"
+  },
+  {
+    "check": "E18 source hash scripts/15_mujoco_budget_transfer.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E18 source hash src/navlab/__init__.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E18 source hash src/navlab/acquisition.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E18 source hash src/navlab/data.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E18 source hash src/navlab/env.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E18 source hash src/navlab/evaluate.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E18 source hash src/navlab/experiments.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E18 source hash src/navlab/model.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E18 source hash src/navlab/planner.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E18 source hash src/navlab/train.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E18 source hash src/navlab_mujoco/__init__.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E18 source hash src/navlab_mujoco/data.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E18 source hash src/navlab_mujoco/env.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E18 source hash src/navlab_mujoco/evaluate.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E18 source hash src/navlab_mujoco/expert.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E18 source hash src/navlab_mujoco/pointmass_data.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E18 source hash src/navlab_mujoco/pointmass_env.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E18 source hash src/navlab_mujoco/pointmass_evaluate.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E18 source hash src/navlab_mujoco/pointmass_expert.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E18 source hash assets/mujoco/pointmass_obstacle.xml",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E18 source hash assets/mujoco/reacher2d.xml",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E18 source hash e14_runner",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E18 source hash run_e18_frozen_confirmation.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E18 source hash run_e16_closed_loop_epochs.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E18 source hash analyze_e14.py",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E16/E17 120-epoch reuse identical rows",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E16/E17 120-epoch reuse identical episodes",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E16/E17 120-epoch reuse identical selection_log",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E16/E17 120-epoch reuse identical round_audit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E18 independent train seeds vs E14",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E18 separate scenes vs E14",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E18 independent train seeds vs E16",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E18 separate scenes vs E16",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E18 independent train seeds vs E17",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "E18 separate scenes vs E17",
+    "pass": true,
+    "detail": ""
+  }
+]

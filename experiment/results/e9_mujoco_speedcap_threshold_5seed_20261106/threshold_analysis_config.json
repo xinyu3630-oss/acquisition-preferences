@@ -1,0 +1,32 @@
+{
+  "methods": [
+    "random",
+    "coverage",
+    "speedcap_q60",
+    "speedcap_q70",
+    "speedcap_q80",
+    "speedcap_q90"
+  ],
+  "quantiles": [
+    0.6,
+    0.7,
+    0.8,
+    0.9
+  ],
+  "training_seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "budgets": [
+    1000,
+    2000,
+    3000
+  ],
+  "eval_episodes_per_cell": 100,
+  "n_boot": 20000,
+  "bootstrap_seed": 20261106,
+  "pilot_mixed_with_formal": false
+}

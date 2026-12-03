@@ -1,0 +1,22 @@
+reference,comparison,budget,metric,metric_label,beneficial_direction,mean_diff_comparison_minus_reference,ci95_low,ci95_high,bootstrap_probability_better,n_training_seeds,n_test_scenes,n_paired_observations
+random,coverage,2000,success,Success rate,higher,-0.054,-0.132,0.026,0.08515,5,100,500
+random,coverage,2000,final_distance,Final distance (m),lower,0.009949053612944554,-0.016500904648615294,0.03689521136277776,0.21855,5,100,500
+random,coverage,2000,timeout,Timeout rate,lower,0.054,-0.028,0.13204999999999564,0.08915,5,100,500
+random,coverage_speed_cap,2000,success,Success rate,higher,0.014,-0.06,0.084,0.65035,5,100,500
+random,coverage_speed_cap,2000,final_distance,Final distance (m),lower,-0.0045446706938129435,-0.01911114645869608,0.010196576706254368,0.7397,5,100,500
+random,coverage_speed_cap,2000,timeout,Timeout rate,lower,-0.014,-0.084,0.06,0.64875,5,100,500
+random,coverage_distance_cap,2000,success,Success rate,higher,0.024,-0.056,0.11,0.70015,5,100,500
+random,coverage_distance_cap,2000,final_distance,Final distance (m),lower,-0.008733251465444852,-0.03505778617106389,0.014731410305423014,0.7604,5,100,500
+random,coverage_distance_cap,2000,timeout,Timeout rate,lower,-0.024,-0.11,0.056,0.70935,5,100,500
+random,coverage_dual_cap,2000,success,Success rate,higher,0.044,-0.038,0.124,0.8564,5,100,500
+random,coverage_dual_cap,2000,final_distance,Final distance (m),lower,-0.006428228762280679,-0.03014165059514919,0.01661651220921755,0.71155,5,100,500
+random,coverage_dual_cap,2000,timeout,Timeout rate,lower,-0.044,-0.124,0.038,0.8572,5,100,500
+coverage,coverage_speed_cap,2000,success,Success rate,higher,0.068,-0.004,0.14,0.96765,5,100,500
+coverage,coverage_speed_cap,2000,final_distance,Final distance (m),lower,-0.014493724306757496,-0.03896622217730024,0.008044873893640326,0.9087,5,100,500
+coverage,coverage_speed_cap,2000,timeout,Timeout rate,lower,-0.068,-0.142,0.002,0.9691,5,100,500
+coverage,coverage_distance_cap,2000,success,Success rate,higher,0.078,0.014,0.14,0.99055,5,100,500
+coverage,coverage_distance_cap,2000,final_distance,Final distance (m),lower,-0.018682305078389406,-0.03702465738078105,-0.002311545848270681,0.98665,5,100,500
+coverage,coverage_distance_cap,2000,timeout,Timeout rate,lower,-0.078,-0.14,-0.014,0.98905,5,100,500
+coverage,coverage_dual_cap,2000,success,Success rate,higher,0.098,0.034,0.162,0.9979,5,100,500
+coverage,coverage_dual_cap,2000,final_distance,Final distance (m),lower,-0.016377282375225233,-0.03649911706561612,0.0019651488745624263,0.96055,5,100,500
+coverage,coverage_dual_cap,2000,timeout,Timeout rate,lower,-0.098,-0.162,-0.032,0.9979,5,100,500

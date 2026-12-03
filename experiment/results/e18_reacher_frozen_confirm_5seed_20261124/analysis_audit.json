@@ -1,0 +1,23 @@
+{
+  "validation": "passed",
+  "n_boot": 50000,
+  "bootstrap_seed": 20261124,
+  "stage": "independent_confirmation",
+  "intervals": "All pointwise95 retained; two primary contrasts additionally have Bonferroni percentile97.5 intervals (approximate family95); all other comparisons exploratory.",
+  "pairing": "resample training seed rows and shared test scene columns independently",
+  "units": "success differences are fractions (multiply by 100 for percentage points); distance in metres",
+  "sd": "sample standard deviation across training seeds, ddof=1; undefined for one seed",
+  "interaction": "(comparison-reference) at higher epochs minus (comparison-reference) at lower epochs",
+  "selection": "average acquired states within each checkpoint interval per seed, then across seeds",
+  "warning": "Five independent new training seeds remain limited. No equivalence or convergence claim. No pooling with development data.",
+  "input_sha256": {
+    "config.json": "158af94ebc75c422b61c6f720af15182c2b7ec3c14ef5379b13ac37686c87f50",
+    "rows.csv": "a666f95684fb80e5258281b6f66ff4996f219ae629f9e5416e4d4e2bf9b2612d",
+    "episodes.csv": "81d3dc9274900b72e3cee86cd1036026b8a690d165ffe60b0548ab71fb898a7e",
+    "selection_log.csv": "16add5d8d79c4f6e246c5c704f46baec2f5af1247967b18e9cf46ed12dbab6cf",
+    "round_audit.csv": "8f53eb1c4d98155e676022ddbcf2dde335250dc094fe6d60595531bc8239f8b7"
+  },
+  "primary": "SpeedCap minus RandomFilter success at budget2000, separately at120 and240 epochs",
+  "decision": "Use family_interval fields for primary evidence, not pointwise95. Values within1e-12 of zero count as zero. A cross-duration claim requires both primary lower bounds above zero; this does not imply superiority to Random.",
+  "registry": "Protocol frozen locally in config before fitting; not an external preregistration."
+}

@@ -1,0 +1,712 @@
+[
+  {
+    "check": "T1 Random joint_speed",
+    "passed": true,
+    "detail": {
+      "manuscript": "0.892 ± 0.057",
+      "recomputed": "0.892 ± 0.057"
+    }
+  },
+  {
+    "check": "T1 Random distance_to_target",
+    "passed": true,
+    "detail": {
+      "manuscript": "0.287 ± 0.023",
+      "recomputed": "0.287 ± 0.023"
+    }
+  },
+  {
+    "check": "T1 Random selected_novelty",
+    "passed": true,
+    "detail": {
+      "manuscript": "0.925 ± 0.031",
+      "recomputed": "0.925 ± 0.031"
+    }
+  },
+  {
+    "check": "T1 Coverage joint_speed",
+    "passed": true,
+    "detail": {
+      "manuscript": "2.250 ± 0.058",
+      "recomputed": "2.250 ± 0.058"
+    }
+  },
+  {
+    "check": "T1 Coverage distance_to_target",
+    "passed": true,
+    "detail": {
+      "manuscript": "0.493 ± 0.025",
+      "recomputed": "0.493 ± 0.025"
+    }
+  },
+  {
+    "check": "T1 Coverage selected_novelty",
+    "passed": true,
+    "detail": {
+      "manuscript": "1.172 ± 0.036",
+      "recomputed": "1.172 ± 0.036"
+    }
+  },
+  {
+    "check": "T1 RandomFilter joint_speed",
+    "passed": true,
+    "detail": {
+      "manuscript": "2.245 ± 0.040",
+      "recomputed": "2.245 ± 0.040"
+    }
+  },
+  {
+    "check": "T1 RandomFilter distance_to_target",
+    "passed": true,
+    "detail": {
+      "manuscript": "0.491 ± 0.022",
+      "recomputed": "0.491 ± 0.022"
+    }
+  },
+  {
+    "check": "T1 RandomFilter selected_novelty",
+    "passed": true,
+    "detail": {
+      "manuscript": "1.155 ± 0.037",
+      "recomputed": "1.155 ± 0.037"
+    }
+  },
+  {
+    "check": "T1 SpeedCap joint_speed",
+    "passed": true,
+    "detail": {
+      "manuscript": "1.097 ± 0.143",
+      "recomputed": "1.097 ± 0.143"
+    }
+  },
+  {
+    "check": "T1 SpeedCap distance_to_target",
+    "passed": true,
+    "detail": {
+      "manuscript": "0.391 ± 0.023",
+      "recomputed": "0.391 ± 0.023"
+    }
+  },
+  {
+    "check": "T1 SpeedCap selected_novelty",
+    "passed": true,
+    "detail": {
+      "manuscript": "0.999 ± 0.041",
+      "recomputed": "0.999 ± 0.041"
+    }
+  },
+  {
+    "check": "T1 Uncertainty joint_speed",
+    "passed": true,
+    "detail": {
+      "manuscript": "1.055 ± 0.245",
+      "recomputed": "1.055 ± 0.245"
+    }
+  },
+  {
+    "check": "T1 Uncertainty distance_to_target",
+    "passed": true,
+    "detail": {
+      "manuscript": "0.387 ± 0.050",
+      "recomputed": "0.387 ± 0.050"
+    }
+  },
+  {
+    "check": "T1 Uncertainty selected_novelty",
+    "passed": true,
+    "detail": {
+      "manuscript": "1.404 ± 0.109",
+      "recomputed": "1.404 ± 0.109"
+    }
+  },
+  {
+    "check": "T1 DWU-RBF joint_speed",
+    "passed": true,
+    "detail": {
+      "manuscript": "0.647 ± 0.147",
+      "recomputed": "0.647 ± 0.147"
+    }
+  },
+  {
+    "check": "T1 DWU-RBF distance_to_target",
+    "passed": true,
+    "detail": {
+      "manuscript": "0.345 ± 0.070",
+      "recomputed": "0.345 ± 0.070"
+    }
+  },
+  {
+    "check": "T1 DWU-RBF selected_novelty",
+    "passed": true,
+    "detail": {
+      "manuscript": "1.350 ± 0.114",
+      "recomputed": "1.350 ± 0.114"
+    }
+  },
+  {
+    "check": "T2 Random column1",
+    "passed": true,
+    "detail": {
+      "manuscript": "46.6 ± 3.9",
+      "recomputed": "46.6 ± 3.9"
+    }
+  },
+  {
+    "check": "T2 Random column2",
+    "passed": true,
+    "detail": {
+      "manuscript": "77.5 ± 5.4",
+      "recomputed": "77.5 ± 5.4"
+    }
+  },
+  {
+    "check": "T2 Random column3",
+    "passed": true,
+    "detail": {
+      "manuscript": "87.1 ± 3.5",
+      "recomputed": "87.1 ± 3.5"
+    }
+  },
+  {
+    "check": "T2 Coverage column1",
+    "passed": true,
+    "detail": {
+      "manuscript": "36.8 ± 8.2",
+      "recomputed": "36.8 ± 8.2"
+    }
+  },
+  {
+    "check": "T2 Coverage column2",
+    "passed": true,
+    "detail": {
+      "manuscript": "66.6 ± 5.7",
+      "recomputed": "66.6 ± 5.7"
+    }
+  },
+  {
+    "check": "T2 Coverage column3",
+    "passed": true,
+    "detail": {
+      "manuscript": "80.0 ± 4.4",
+      "recomputed": "80.0 ± 4.4"
+    }
+  },
+  {
+    "check": "T2 RandomFilter column1",
+    "passed": true,
+    "detail": {
+      "manuscript": "35.3 ± 4.7",
+      "recomputed": "35.3 ± 4.7"
+    }
+  },
+  {
+    "check": "T2 RandomFilter column2",
+    "passed": true,
+    "detail": {
+      "manuscript": "71.3 ± 5.5",
+      "recomputed": "71.3 ± 5.5"
+    }
+  },
+  {
+    "check": "T2 RandomFilter column3",
+    "passed": true,
+    "detail": {
+      "manuscript": "82.0 ± 3.7",
+      "recomputed": "82.0 ± 3.7"
+    }
+  },
+  {
+    "check": "T2 SpeedCap column1",
+    "passed": true,
+    "detail": {
+      "manuscript": "50.2 ± 8.9",
+      "recomputed": "50.2 ± 8.9"
+    }
+  },
+  {
+    "check": "T2 SpeedCap column2",
+    "passed": true,
+    "detail": {
+      "manuscript": "80.6 ± 6.9",
+      "recomputed": "80.6 ± 6.9"
+    }
+  },
+  {
+    "check": "T2 SpeedCap column3",
+    "passed": true,
+    "detail": {
+      "manuscript": "85.7 ± 3.9",
+      "recomputed": "85.7 ± 3.9"
+    }
+  },
+  {
+    "check": "T3 Random column1",
+    "passed": true,
+    "detail": {
+      "manuscript": "82.3 ± 6.0",
+      "recomputed": "82.3 ± 6.0"
+    }
+  },
+  {
+    "check": "T3 Random column2",
+    "passed": true,
+    "detail": {
+      "manuscript": "86.3 ± 2.5",
+      "recomputed": "86.3 ± 2.5"
+    }
+  },
+  {
+    "check": "T3 Random column3",
+    "passed": true,
+    "detail": {
+      "manuscript": "83.3 ± 1.2",
+      "recomputed": "83.3 ± 1.2"
+    }
+  },
+  {
+    "check": "T3 Coverage column1",
+    "passed": true,
+    "detail": {
+      "manuscript": "70.3 ± 5.0",
+      "recomputed": "70.3 ± 5.0"
+    }
+  },
+  {
+    "check": "T3 Coverage column2",
+    "passed": true,
+    "detail": {
+      "manuscript": "82.3 ± 2.5",
+      "recomputed": "82.3 ± 2.5"
+    }
+  },
+  {
+    "check": "T3 Coverage column3",
+    "passed": true,
+    "detail": {
+      "manuscript": "84.7 ± 2.1",
+      "recomputed": "84.7 ± 2.1"
+    }
+  },
+  {
+    "check": "T3 SpeedCap column1",
+    "passed": true,
+    "detail": {
+      "manuscript": "82.0 ± 2.6",
+      "recomputed": "82.0 ± 2.6"
+    }
+  },
+  {
+    "check": "T3 SpeedCap column2",
+    "passed": true,
+    "detail": {
+      "manuscript": "89.3 ± 2.5",
+      "recomputed": "89.3 ± 2.5"
+    }
+  },
+  {
+    "check": "T3 SpeedCap column3",
+    "passed": true,
+    "detail": {
+      "manuscript": "86.7 ± 6.8",
+      "recomputed": "86.7 ± 6.8"
+    }
+  },
+  {
+    "check": "T3 RandomFilter column1",
+    "passed": true,
+    "detail": {
+      "manuscript": "75.7 ± 3.2",
+      "recomputed": "75.7 ± 3.2"
+    }
+  },
+  {
+    "check": "T3 RandomFilter column2",
+    "passed": true,
+    "detail": {
+      "manuscript": "84.7 ± 3.2",
+      "recomputed": "84.7 ± 3.2"
+    }
+  },
+  {
+    "check": "T3 RandomFilter column3",
+    "passed": true,
+    "detail": {
+      "manuscript": "85.7 ± 4.7",
+      "recomputed": "85.7 ± 4.7"
+    }
+  },
+  {
+    "check": "T3 Uncertainty column1",
+    "passed": true,
+    "detail": {
+      "manuscript": "32.3 ± 3.1",
+      "recomputed": "32.3 ± 3.1"
+    }
+  },
+  {
+    "check": "T3 Uncertainty column2",
+    "passed": true,
+    "detail": {
+      "manuscript": "51.0 ± 2.0",
+      "recomputed": "51.0 ± 2.0"
+    }
+  },
+  {
+    "check": "T3 Uncertainty column3",
+    "passed": true,
+    "detail": {
+      "manuscript": "45.3 ± 9.0",
+      "recomputed": "45.3 ± 9.0"
+    }
+  },
+  {
+    "check": "T3 DWU-RBF column1",
+    "passed": true,
+    "detail": {
+      "manuscript": "35.7 ± 7.5",
+      "recomputed": "35.7 ± 7.5"
+    }
+  },
+  {
+    "check": "T3 DWU-RBF column2",
+    "passed": true,
+    "detail": {
+      "manuscript": "40.0 ± 13.2",
+      "recomputed": "40.0 ± 13.2"
+    }
+  },
+  {
+    "check": "T3 DWU-RBF column3",
+    "passed": true,
+    "detail": {
+      "manuscript": "40.7 ± 8.0",
+      "recomputed": "40.7 ± 8.0"
+    }
+  },
+  {
+    "check": "T4 Random column1",
+    "passed": true,
+    "detail": {
+      "manuscript": "82.4 ± 1.1",
+      "recomputed": "82.4 ± 1.1"
+    }
+  },
+  {
+    "check": "T4 Random column2",
+    "passed": true,
+    "detail": {
+      "manuscript": "82.4 ± 2.6",
+      "recomputed": "82.4 ± 2.6"
+    }
+  },
+  {
+    "check": "T4 Coverage column1",
+    "passed": true,
+    "detail": {
+      "manuscript": "79.4 ± 4.8",
+      "recomputed": "79.4 ± 4.8"
+    }
+  },
+  {
+    "check": "T4 Coverage column2",
+    "passed": true,
+    "detail": {
+      "manuscript": "81.6 ± 3.4",
+      "recomputed": "81.6 ± 3.4"
+    }
+  },
+  {
+    "check": "T4 SpeedCap column1",
+    "passed": true,
+    "detail": {
+      "manuscript": "85.2 ± 2.5",
+      "recomputed": "85.2 ± 2.5"
+    }
+  },
+  {
+    "check": "T4 SpeedCap column2",
+    "passed": true,
+    "detail": {
+      "manuscript": "86.6 ± 4.8",
+      "recomputed": "86.6 ± 4.8"
+    }
+  },
+  {
+    "check": "T4 RandomFilter column1",
+    "passed": true,
+    "detail": {
+      "manuscript": "83.2 ± 3.1",
+      "recomputed": "83.2 ± 3.1"
+    }
+  },
+  {
+    "check": "T4 RandomFilter column2",
+    "passed": true,
+    "detail": {
+      "manuscript": "83.6 ± 1.5",
+      "recomputed": "83.6 ± 1.5"
+    }
+  },
+  {
+    "check": "T4 Uncertainty column1",
+    "passed": true,
+    "detail": {
+      "manuscript": "46.0 ± 9.6",
+      "recomputed": "46.0 ± 9.6"
+    }
+  },
+  {
+    "check": "T4 Uncertainty column2",
+    "passed": true,
+    "detail": {
+      "manuscript": "40.6 ± 10.4",
+      "recomputed": "40.6 ± 10.4"
+    }
+  },
+  {
+    "check": "T4 DWU-RBF column1",
+    "passed": true,
+    "detail": {
+      "manuscript": "38.0 ± 13.0",
+      "recomputed": "38.0 ± 13.0"
+    }
+  },
+  {
+    "check": "T4 DWU-RBF column2",
+    "passed": true,
+    "detail": {
+      "manuscript": "44.2 ± 11.2",
+      "recomputed": "44.2 ± 11.2"
+    }
+  },
+  {
+    "check": "T5 PointNav: Coverage − history-only B2000 mean",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "check": "T5 PointNav: Coverage − history-only B2000 interval",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "check": "T5 PointNav: Coverage − history-only B2000 raw mean",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "check": "T5 PointNav: Coverage − history-only B2000 seeds",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "check": "T5 PointNav: Coverage − history-only B3000 mean",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "check": "T5 PointNav: Coverage − history-only B3000 interval",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "check": "T5 PointNav: Coverage − history-only B3000 raw mean",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "check": "T5 PointNav: Coverage − history-only B3000 seeds",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "check": "T5 PointNav: Coverage − history-only B5000 mean",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "check": "T5 PointNav: Coverage − history-only B5000 interval",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "check": "T5 PointNav: Coverage − history-only B5000 raw mean",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "check": "T5 PointNav: Coverage − history-only B5000 seeds",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "check": "T5 PointMass: Coverage − Random B1000 mean",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "check": "T5 PointMass: Coverage − Random B1000 interval",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "check": "T5 PointMass: Coverage − Random B1000 raw mean",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "check": "T5 PointMass: Coverage − Random B1000 seeds",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "check": "T5 PointMass: Coverage − Random B2000 mean",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "check": "T5 PointMass: Coverage − Random B2000 interval",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "check": "T5 PointMass: Coverage − Random B2000 raw mean",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "check": "T5 PointMass: Coverage − Random B2000 seeds",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "check": "T5 PointMass: Coverage − Random B3000 mean",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "check": "T5 PointMass: Coverage − Random B3000 interval",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "check": "T5 PointMass: Coverage − Random B3000 raw mean",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "check": "T5 PointMass: Coverage − Random B3000 seeds",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "check": "T5 PointMass: SpeedCap − Coverage B1000 mean",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "check": "T5 PointMass: SpeedCap − Coverage B1000 interval",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "check": "T5 PointMass: SpeedCap − Coverage B1000 raw mean",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "check": "T5 PointMass: SpeedCap − Coverage B1000 seeds",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "check": "T5 PointMass: SpeedCap − Coverage B2000 mean",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "check": "T5 PointMass: SpeedCap − Coverage B2000 interval",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "check": "T5 PointMass: SpeedCap − Coverage B2000 raw mean",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "check": "T5 PointMass: SpeedCap − Coverage B2000 seeds",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "check": "T5 PointMass: SpeedCap − Coverage B3000 mean",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "check": "T5 PointMass: SpeedCap − Coverage B3000 interval",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "check": "T5 PointMass: SpeedCap − Coverage B3000 raw mean",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "check": "T5 PointMass: SpeedCap − Coverage B3000 seeds",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "check": "R1 E14 60 joint_speed",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "check": "R1 E14 60 distance_to_target",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "check": "R1 E18 120 joint_speed",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "check": "R1 E18 120 distance_to_target",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "check": "R1 E18 240 joint_speed",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "check": "R1 E18 240 distance_to_target",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "check": "R2 retention min/max",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "check": "R2 threshold violations",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "check": "R5 loss epoch120",
+    "passed": true,
+    "detail": null
+  },
+  {
+    "check": "R5 loss epoch240",
+    "passed": true,
+    "detail": null
+  }
+]

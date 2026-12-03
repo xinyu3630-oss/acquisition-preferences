@@ -1,0 +1,11 @@
+This repository uses different licenses for code and research materials.
+
+Project-owned software and executable/model source files: MIT; see LICENSE-CODE.
+Project-owned research data, figures and narrative documentation: CC BY 4.0;
+see LICENSE-DATA.
+
+provenance/license_scope.json assigns the applicable license by file.
+Existing third-party notices take precedence for third-party material.
+External dependencies are not relicensed by this repository. Standard
+license texts retain their respective terms; the file map is not a grant
+of rights in those legal texts.

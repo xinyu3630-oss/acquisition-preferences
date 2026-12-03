@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-03",
+  "licensor": "Xinyu Wang",
+  "code_license": "MIT",
+  "data_license": "CC-BY-4.0",
+  "existing_files_changed": [
+    "LICENSE_STATUS.txt",
+    "README.md",
+    "docs/RELEASE_CHECKLIST.md",
+    "开始阅读.md"
+  ],
+  "scientific_sources_unchanged": 198,
+  "analysis_code_unchanged": true,
+  "experiment_data_unchanged": true,
+  "numerical_reanalysis": "Not repeated; no scientific source or executable analysis changed. Previous validation retained.",
+  "uploaded": false
+}

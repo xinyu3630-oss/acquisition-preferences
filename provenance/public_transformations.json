@@ -1,0 +1,128 @@
+[
+  {
+    "path": "experiment/results/e14_reacher_controls_10seed_20261123/config.json",
+    "original_sha256": "c56d94b422b9738fa2e1cfcd62d907a6131721e0a456e67ac1eec99f6c78c83e",
+    "public_sha256": "e4b1ffe05ebd4972ad2039c532f214136343915e6dcb4ac9ba2f49367acf177d",
+    "change": "Replace historical absolute path strings/keys with package-relative provenance paths; preserve all other JSON values."
+  },
+  {
+    "path": "experiment/results/e15_reacher_baseline_diagnostics_20261124/config.json",
+    "original_sha256": "6abf6741f9716494ab9e1363f3e7e38d11a37ddc08c6590af9421ee430a967c5",
+    "public_sha256": "e48b66390c1ffd4d401429f30080c29c5ec43a299db0608e3f9bf2ccee580ddc",
+    "change": "Replace historical absolute path strings/keys with package-relative provenance paths; preserve all other JSON values."
+  },
+  {
+    "path": "experiment/results/e16_reacher_closed_loop_epochs_dev_20261124/config.json",
+    "original_sha256": "82c62ec0c19f07284de8dee3d28aa11f0e3fb065cca33ede80d22636c8eb4383",
+    "public_sha256": "8b9311ca090f82cf8645c3aaa62b87f0c22c83c72e9dafec6f34e98d73bc946b",
+    "change": "Replace historical absolute path strings/keys with package-relative provenance paths; preserve all other JSON values."
+  },
+  {
+    "path": "experiment/results/e16_reacher_closed_loop_epochs_dev_20261124/epochs120/config.json",
+    "original_sha256": "77ed5ffc5c0108a38b8cbcced4a039ac44e7c3b8ace3093a1361dbbd416c5a42",
+    "public_sha256": "1974c144935ad1a2a3dd09ab6a05dbd498f5e5c6c3a284a336c75ea74092c777",
+    "change": "Replace historical absolute path strings/keys with package-relative provenance paths; preserve all other JSON values."
+  },
+  {
+    "path": "experiment/results/e17_reacher_epochs240_dev_20261124/config.json",
+    "original_sha256": "6725cb3f50dd6d62d84dc4f8cd7932911299ba64be6c701f76bfc343cebbe55d",
+    "public_sha256": "132db2dc063a6c82efd8001f0c0cef54dc4838a7262d739a0e18d4f90cd69ff5",
+    "change": "Replace historical absolute path strings/keys with package-relative provenance paths; preserve all other JSON values."
+  },
+  {
+    "path": "experiment/results/e18_reacher_frozen_confirm_5seed_20261124/config.json",
+    "original_sha256": "158af94ebc75c422b61c6f720af15182c2b7ec3c14ef5379b13ac37686c87f50",
+    "public_sha256": "acaa9a7f6c79c5907cb5a9996ec3cee076ce580633d39f1efd1117490b7d9406",
+    "change": "Replace historical absolute path strings/keys with package-relative provenance paths; preserve all other JSON values."
+  },
+  {
+    "path": "paper_analysis/outputs/content_audit_20261125/internal/support_effects.csv",
+    "original_sha256": "7bf65443a534ced48ad36a2fe0d0f540959da3f771af8eb968ae7404458c88a5",
+    "public_sha256": "c812f10db4494dd21fdab68d3436326c8f9596cf76e28420f387e63e4f8c8f06",
+    "change": "Normalize only provenance columns: source_file. Numeric fields and all other cells remain text-identical."
+  },
+  {
+    "path": "paper_analysis/outputs/key_analysis_20261126/bootstrap_sensitivity.csv",
+    "original_sha256": "415d1d7c103420f39906306bd0c6bbbf20a7f83d15399658bcd27e0e1665f1c7",
+    "public_sha256": "d04e4749f8eccd5d2587b897c6083ec32f106e4a3b76e7a270b27636ef52070d",
+    "change": "Normalize only provenance columns: source. Numeric fields and all other cells remain text-identical."
+  },
+  {
+    "path": "paper_analysis/e14_extension/run_e15_diagnostics.py",
+    "original_sha256": "9e970cf8b768b886cc0cc403b9076fdd60cc3917223b421ee8cf10188259da23",
+    "public_sha256": "7457f0b4f5615f38a7c0357947978c90987f30b98f52014809739d7981ad6396",
+    "change": "Change only the default project location to the package experiment directory. The E15 recorded source hash continues to identify the historical original."
+  },
+  {
+    "path": "experiment/scripts/18_analyze_mujoco_bias_intervention.py",
+    "original_sha256": "b855794ee2c3a97627ec3d68060e41eb9d41bf186bb864d4888833b10aff3f4d",
+    "public_sha256": "89a0da0b071ac892a1a3250103c24acafdbe81d4b27c1e27a26e85b0db7d1c5a",
+    "change": "Resolve the plotting cache through the operating-system temporary directory; analysis expressions unchanged."
+  },
+  {
+    "path": "experiment/scripts/20_analyze_mujoco_speedcap_sensitivity.py",
+    "original_sha256": "22c8207b5eef5e029060235a049c77149a1292c2ff750e4ad3e6c80b96bc9759",
+    "public_sha256": "e0918c20a806ce13291e17f39bb0770c5e382e05d0089ebdbbc2cda8bcd2ef63",
+    "change": "Resolve the plotting cache through the operating-system temporary directory; analysis expressions unchanged."
+  },
+  {
+    "path": "experiment/scripts/22_analyze_mujoco_pointmass_e11.py",
+    "original_sha256": "bfec3d151cef86f162c0f7e3c5f79d408e4314888e6f3926423930eb0fb8933d",
+    "public_sha256": "7cec19ed016e09d5ef7989bcdd063915fe1592065a70a17935f1868946399001",
+    "change": "Resolve the plotting cache through the operating-system temporary directory; analysis expressions unchanged."
+  },
+  {
+    "path": "paper_analysis/outputs/content_audit_20261125/internal/audit_core.py",
+    "original_sha256": "b2d24fbeb34eaa31ebbb5a5794bf12a6dec965411b414b17553798f69aebe0f6",
+    "public_sha256": "d0044b0ea4e7eea78e209ad67f707ff9c3b408cdadccea9d2e43ca8983e59b44",
+    "change": "Delegate legacy entry point to the portable equivalent, preserving --out requirements; original remains in the private local archive."
+  },
+  {
+    "path": "paper_analysis/outputs/six_page_layout_20261126/internal/compact_figures.py",
+    "original_sha256": "c46a92f30143dae1d70aba17248516b2b8effaf7be78012d95581ad797a813ba",
+    "public_sha256": "cb7d60dfa5e8a04cc86d3d8049572b0558485b4c61e50ea357d82e0bf532eb9d",
+    "change": "Delegate legacy entry point to the portable equivalent, preserving --out requirements; original remains in the private local archive."
+  },
+  {
+    "path": "paper_analysis/e14_extension/plot_ieee_columns.py",
+    "original_sha256": "4c35ec66405b9eb453a4386d63b6faaea3962be205301ace784498f9113e07ae",
+    "public_sha256": "a5069ad34c48a077fb28036580a3079eb0ac10e8593688d0fee4f35cc42168af",
+    "change": "Resolve archived plotting inputs relative to package, use OS temporary cache, and require a new external output directory; plotting expressions unchanged."
+  },
+  {
+    "path": "paper_analysis/outputs/content_audit_20261125/internal/audit_support.py",
+    "original_sha256": "7b92286b29890e7e619e77530ab52cf3f280fc333b471564347232b6c15caa03",
+    "public_sha256": "dd34d8192cd46ae78d5303b43f901aa0c1f07f5de7515c62002cb18cc87e0e57",
+    "change": "Use package-relative inputs and a required fresh external output directory. Followup reads the archived support-effects input. Resampling settings and computations unchanged; this historical supporting-task replay is outside the default validated command."
+  },
+  {
+    "path": "paper_analysis/outputs/content_audit_20261125/internal/audit_bootstrap_followup.py",
+    "original_sha256": "f9e863635b8dd165f18dd7e732208f06019d96f0e821987e496a3ac50fc39042",
+    "public_sha256": "96058423f8d891143e92ffd234ef330c59739864e30a3d6990926e22dd4eefeb",
+    "change": "Use package-relative inputs and a required fresh external output directory. Followup reads the archived support-effects input. Resampling settings and computations unchanged; this historical supporting-task replay is outside the default validated command."
+  },
+  {
+    "path": "paper_analysis/outputs/key_analysis_20261126/internal/analyze_existing.py",
+    "original_sha256": "7173b506fe3bc8c4c13ec26b29113e705c4f7faef7b8593275e41cbd4b5ed984",
+    "public_sha256": "bca0ad3b28a82d021302504c3e9c1abb75cafa54b3913675efacaa0ff79919ad",
+    "change": "Resolve inputs relative to package, require fresh external outputs, and write relative source labels. Numerical and resampling calculations unchanged."
+  },
+  {
+    "path": "paper_analysis/outputs/same_pool_diagnostic_20261126/analyze_same_pool.py",
+    "original_sha256": "f1840e5fed59f6b9a47715210ed17dbcb6626319f21df13646421ba404f063fa",
+    "public_sha256": "916aeaeb6e66d39c52fc8b06f39cae4a76c96505cb6616d4e2d9304145d0647a",
+    "change": "Set package-relative project default and require fresh external outputs; normalize generated provenance paths. Same-pool extraction and metrics unchanged."
+  },
+  {
+    "path": "experiment/requirements-lock.txt",
+    "original_sha256": "6f14474062747f9a06fb2be9419a962089e212cce9abb4a5b118b45364f471c9",
+    "public_sha256": "05dd6e1ed70d59a0d1451c3952d89b16dc0e26e187cbb473f83a9d8dd3049366",
+    "change": "Remove one machine-local authoring-tool installation entry; retain every remaining dependency/version line. This historical snapshot is not the analysis installation file."
+  },
+  {
+    "path": "analysis/verify_original_files.py",
+    "original_sha256": "f7db2eca79a2114934c82055c94c3faa4dcb5db27b30b7ba30904499dc6c0b94",
+    "public_sha256": "61dcc636ebece3687e7bd381dff5fbfd5df89327e2fdafe99b664b79288023a5",
+    "change": "Verify public file checksums; report unchanged originals separately from documented transformations."
+  }
+]

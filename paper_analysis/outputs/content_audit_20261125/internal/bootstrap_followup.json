@@ -1,0 +1,26 @@
+[
+  {
+    "cohort": "E10",
+    "seed": 20261107,
+    "max_interval_error": 9.367506770274758e-17,
+    "max_bootstrap_mean_error": 0.0,
+    "seed_provenance": "not preserved in analysis config; matching replay, not proof of pre-specification",
+    "pass": true
+  },
+  {
+    "cohort": "E6",
+    "seed": 20261104,
+    "max_interval_error": 9.020562075079397e-17,
+    "max_bootstrap_mean_error": 9.996344030316351e-17,
+    "seed_provenance": "not preserved in analysis config; matching replay, not proof of pre-specification",
+    "pass": true
+  },
+  {
+    "cohort": "E12-Nav",
+    "seed": 20261107,
+    "max_interval_error": 9.71445146547012e-17,
+    "max_bootstrap_mean_error": 9.71445146547012e-17,
+    "seed_provenance": "README",
+    "pass": true
+  }
+]

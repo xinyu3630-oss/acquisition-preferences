@@ -1,0 +1,446 @@
+{
+  "purpose": "Read-only provenance verification for PLOS ONE methods revision; no training or new inferential analysis",
+  "checks": [
+    {
+      "check": "E14 input config.json",
+      "pass": true
+    },
+    {
+      "check": "E14 input rows.csv",
+      "pass": true
+    },
+    {
+      "check": "E14 input episodes.csv",
+      "pass": true
+    },
+    {
+      "check": "E14 input selection_log.csv",
+      "pass": true
+    },
+    {
+      "check": "E14 input round_audit.csv",
+      "pass": true
+    },
+    {
+      "check": "E14 source scripts/15_mujoco_budget_transfer.py",
+      "pass": true
+    },
+    {
+      "check": "E14 source src/navlab/__init__.py",
+      "pass": true
+    },
+    {
+      "check": "E14 source src/navlab/acquisition.py",
+      "pass": true
+    },
+    {
+      "check": "E14 source src/navlab/data.py",
+      "pass": true
+    },
+    {
+      "check": "E14 source src/navlab/env.py",
+      "pass": true
+    },
+    {
+      "check": "E14 source src/navlab/evaluate.py",
+      "pass": true
+    },
+    {
+      "check": "E14 source src/navlab/experiments.py",
+      "pass": true
+    },
+    {
+      "check": "E14 source src/navlab/model.py",
+      "pass": true
+    },
+    {
+      "check": "E14 source src/navlab/planner.py",
+      "pass": true
+    },
+    {
+      "check": "E14 source src/navlab/train.py",
+      "pass": true
+    },
+    {
+      "check": "E14 source src/navlab_mujoco/__init__.py",
+      "pass": true
+    },
+    {
+      "check": "E14 source src/navlab_mujoco/data.py",
+      "pass": true
+    },
+    {
+      "check": "E14 source src/navlab_mujoco/env.py",
+      "pass": true
+    },
+    {
+      "check": "E14 source src/navlab_mujoco/evaluate.py",
+      "pass": true
+    },
+    {
+      "check": "E14 source src/navlab_mujoco/expert.py",
+      "pass": true
+    },
+    {
+      "check": "E14 source src/navlab_mujoco/pointmass_data.py",
+      "pass": true
+    },
+    {
+      "check": "E14 source src/navlab_mujoco/pointmass_env.py",
+      "pass": true
+    },
+    {
+      "check": "E14 source src/navlab_mujoco/pointmass_evaluate.py",
+      "pass": true
+    },
+    {
+      "check": "E14 source src/navlab_mujoco/pointmass_expert.py",
+      "pass": true
+    },
+    {
+      "check": "E14 source assets/mujoco/pointmass_obstacle.xml",
+      "pass": true
+    },
+    {
+      "check": "E14 source assets/mujoco/reacher2d.xml",
+      "pass": true
+    },
+    {
+      "check": "E14 per-seed success from episodes",
+      "pass": true,
+      "rows": 180
+    },
+    {
+      "check": "E16 input config.json",
+      "pass": true
+    },
+    {
+      "check": "E16 input rows.csv",
+      "pass": true
+    },
+    {
+      "check": "E16 input episodes.csv",
+      "pass": true
+    },
+    {
+      "check": "E16 input selection_log.csv",
+      "pass": true
+    },
+    {
+      "check": "E16 input round_audit.csv",
+      "pass": true
+    },
+    {
+      "check": "E16 source scripts/15_mujoco_budget_transfer.py",
+      "pass": true
+    },
+    {
+      "check": "E16 source src/navlab/__init__.py",
+      "pass": true
+    },
+    {
+      "check": "E16 source src/navlab/acquisition.py",
+      "pass": true
+    },
+    {
+      "check": "E16 source src/navlab/data.py",
+      "pass": true
+    },
+    {
+      "check": "E16 source src/navlab/env.py",
+      "pass": true
+    },
+    {
+      "check": "E16 source src/navlab/evaluate.py",
+      "pass": true
+    },
+    {
+      "check": "E16 source src/navlab/experiments.py",
+      "pass": true
+    },
+    {
+      "check": "E16 source src/navlab/model.py",
+      "pass": true
+    },
+    {
+      "check": "E16 source src/navlab/planner.py",
+      "pass": true
+    },
+    {
+      "check": "E16 source src/navlab/train.py",
+      "pass": true
+    },
+    {
+      "check": "E16 source src/navlab_mujoco/__init__.py",
+      "pass": true
+    },
+    {
+      "check": "E16 source src/navlab_mujoco/data.py",
+      "pass": true
+    },
+    {
+      "check": "E16 source src/navlab_mujoco/env.py",
+      "pass": true
+    },
+    {
+      "check": "E16 source src/navlab_mujoco/evaluate.py",
+      "pass": true
+    },
+    {
+      "check": "E16 source src/navlab_mujoco/expert.py",
+      "pass": true
+    },
+    {
+      "check": "E16 source src/navlab_mujoco/pointmass_data.py",
+      "pass": true
+    },
+    {
+      "check": "E16 source src/navlab_mujoco/pointmass_env.py",
+      "pass": true
+    },
+    {
+      "check": "E16 source src/navlab_mujoco/pointmass_evaluate.py",
+      "pass": true
+    },
+    {
+      "check": "E16 source src/navlab_mujoco/pointmass_expert.py",
+      "pass": true
+    },
+    {
+      "check": "E16 source assets/mujoco/pointmass_obstacle.xml",
+      "pass": true
+    },
+    {
+      "check": "E16 source assets/mujoco/reacher2d.xml",
+      "pass": true
+    },
+    {
+      "check": "E16 per-seed success from episodes",
+      "pass": true,
+      "rows": 108
+    },
+    {
+      "check": "E17 input config.json",
+      "pass": true
+    },
+    {
+      "check": "E17 input rows.csv",
+      "pass": true
+    },
+    {
+      "check": "E17 input episodes.csv",
+      "pass": true
+    },
+    {
+      "check": "E17 input selection_log.csv",
+      "pass": true
+    },
+    {
+      "check": "E17 input round_audit.csv",
+      "pass": true
+    },
+    {
+      "check": "E17 source scripts/15_mujoco_budget_transfer.py",
+      "pass": true
+    },
+    {
+      "check": "E17 source src/navlab/__init__.py",
+      "pass": true
+    },
+    {
+      "check": "E17 source src/navlab/acquisition.py",
+      "pass": true
+    },
+    {
+      "check": "E17 source src/navlab/data.py",
+      "pass": true
+    },
+    {
+      "check": "E17 source src/navlab/env.py",
+      "pass": true
+    },
+    {
+      "check": "E17 source src/navlab/evaluate.py",
+      "pass": true
+    },
+    {
+      "check": "E17 source src/navlab/experiments.py",
+      "pass": true
+    },
+    {
+      "check": "E17 source src/navlab/model.py",
+      "pass": true
+    },
+    {
+      "check": "E17 source src/navlab/planner.py",
+      "pass": true
+    },
+    {
+      "check": "E17 source src/navlab/train.py",
+      "pass": true
+    },
+    {
+      "check": "E17 source src/navlab_mujoco/__init__.py",
+      "pass": true
+    },
+    {
+      "check": "E17 source src/navlab_mujoco/data.py",
+      "pass": true
+    },
+    {
+      "check": "E17 source src/navlab_mujoco/env.py",
+      "pass": true
+    },
+    {
+      "check": "E17 source src/navlab_mujoco/evaluate.py",
+      "pass": true
+    },
+    {
+      "check": "E17 source src/navlab_mujoco/expert.py",
+      "pass": true
+    },
+    {
+      "check": "E17 source src/navlab_mujoco/pointmass_data.py",
+      "pass": true
+    },
+    {
+      "check": "E17 source src/navlab_mujoco/pointmass_env.py",
+      "pass": true
+    },
+    {
+      "check": "E17 source src/navlab_mujoco/pointmass_evaluate.py",
+      "pass": true
+    },
+    {
+      "check": "E17 source src/navlab_mujoco/pointmass_expert.py",
+      "pass": true
+    },
+    {
+      "check": "E17 source assets/mujoco/pointmass_obstacle.xml",
+      "pass": true
+    },
+    {
+      "check": "E17 source assets/mujoco/reacher2d.xml",
+      "pass": true
+    },
+    {
+      "check": "E17 per-seed success from episodes",
+      "pass": true,
+      "rows": 108
+    },
+    {
+      "check": "E18 input config.json",
+      "pass": true
+    },
+    {
+      "check": "E18 input rows.csv",
+      "pass": true
+    },
+    {
+      "check": "E18 input episodes.csv",
+      "pass": true
+    },
+    {
+      "check": "E18 input selection_log.csv",
+      "pass": true
+    },
+    {
+      "check": "E18 input round_audit.csv",
+      "pass": true
+    },
+    {
+      "check": "E18 source scripts/15_mujoco_budget_transfer.py",
+      "pass": true
+    },
+    {
+      "check": "E18 source src/navlab/__init__.py",
+      "pass": true
+    },
+    {
+      "check": "E18 source src/navlab/acquisition.py",
+      "pass": true
+    },
+    {
+      "check": "E18 source src/navlab/data.py",
+      "pass": true
+    },
+    {
+      "check": "E18 source src/navlab/env.py",
+      "pass": true
+    },
+    {
+      "check": "E18 source src/navlab/evaluate.py",
+      "pass": true
+    },
+    {
+      "check": "E18 source src/navlab/experiments.py",
+      "pass": true
+    },
+    {
+      "check": "E18 source src/navlab/model.py",
+      "pass": true
+    },
+    {
+      "check": "E18 source src/navlab/planner.py",
+      "pass": true
+    },
+    {
+      "check": "E18 source src/navlab/train.py",
+      "pass": true
+    },
+    {
+      "check": "E18 source src/navlab_mujoco/__init__.py",
+      "pass": true
+    },
+    {
+      "check": "E18 source src/navlab_mujoco/data.py",
+      "pass": true
+    },
+    {
+      "check": "E18 source src/navlab_mujoco/env.py",
+      "pass": true
+    },
+    {
+      "check": "E18 source src/navlab_mujoco/evaluate.py",
+      "pass": true
+    },
+    {
+      "check": "E18 source src/navlab_mujoco/expert.py",
+      "pass": true
+    },
+    {
+      "check": "E18 source src/navlab_mujoco/pointmass_data.py",
+      "pass": true
+    },
+    {
+      "check": "E18 source src/navlab_mujoco/pointmass_env.py",
+      "pass": true
+    },
+    {
+      "check": "E18 source src/navlab_mujoco/pointmass_evaluate.py",
+      "pass": true
+    },
+    {
+      "check": "E18 source src/navlab_mujoco/pointmass_expert.py",
+      "pass": true
+    },
+    {
+      "check": "E18 source assets/mujoco/pointmass_obstacle.xml",
+      "pass": true
+    },
+    {
+      "check": "E18 source assets/mujoco/reacher2d.xml",
+      "pass": true
+    },
+    {
+      "check": "E18 per-seed success from episodes",
+      "pass": true,
+      "rows": 180
+    }
+  ],
+  "all_pass": true,
+  "limitations": [
+    "Funding, competing interests, authorship allocation and public repository deposition are not inferable from experimental logs.",
+    "E6 and E10 bootstrap seeds are supported by archived matching replays, not original analysis-config provenance."
+  ]
+}

@@ -1,0 +1,7 @@
+Licensing selected and applied on 2026-12-03.
+Copyright holder / licensor: Xinyu Wang
+Code: MIT (LICENSE-CODE).
+Research data, figures and narrative documentation: CC BY 4.0 (LICENSE-DATA).
+The user confirmed acceptance of commercial reuse/modification and authority to license.
+Scope: the cleaned public candidate package; third-party licenses remain applicable.
+This local update did not publish or upload the package.

@@ -1,0 +1,96 @@
+{
+  "seeds": [
+    300,
+    301,
+    302,
+    303,
+    304
+  ],
+  "initial_demos": 20,
+  "budgets": [
+    1000,
+    2000,
+    3000
+  ],
+  "query_batch": 100,
+  "candidate_episodes": 20,
+  "ensemble_size": 3,
+  "epochs": [
+    120,
+    240
+  ],
+  "eval_seed_base": 1800000000,
+  "eval_episodes": 100,
+  "methods": [
+    "random",
+    "coverage",
+    "coverage_speed_cap",
+    "coverage_random_filter",
+    "uncertainty",
+    "density_uncertainty"
+  ],
+  "hybrid_multiplier": 3,
+  "difficulty_quantile": 0.8,
+  "experiment": "E18_frozen_confirmation_v1",
+  "stage": "independent_confirmation",
+  "initial_counts": {
+    "300": 436,
+    "301": 421,
+    "302": 424,
+    "303": 397,
+    "304": 408
+  },
+  "source_hashes": {
+    "scripts/15_mujoco_budget_transfer.py": "45572bc208592747e347f7eb7c52544546ec04472a9b424adff6b30ef0832ad6",
+    "src/navlab/__init__.py": "694f93097f76598a7c339ed01751e31663016462b342e7a915d58e7e52142735",
+    "src/navlab/acquisition.py": "bd8642e80158233d8e5509a3737c5deee22d8c19faca0a5721943129eb3af1f7",
+    "src/navlab/data.py": "fa0c6d119ef4d668571436cc0f565e0389a35f9258ecdd9a32e457aeaa12ef22",
+    "src/navlab/env.py": "5cfd3fc55e568767a4ace79b0e712683ac723704f5c3271b9ed28125790c36fc",
+    "src/navlab/evaluate.py": "ce5640e474d32aefaf769de323a99915493296adc7c0f6ea98ea918ecd5185a5",
+    "src/navlab/experiments.py": "2f799d6171eac8fb2425f26db655f9448599d6835d1f0a992d2cce7427cee84b",
+    "src/navlab/model.py": "74058e8a7a3f14ce0d0073586a0cd30a3f0c92551054a5013fa2e81beecc1585",
+    "src/navlab/planner.py": "ae4302701f9adc3b771891c000e88feef83288c4f301cd2df5308975bd683c37",
+    "src/navlab/train.py": "13d26defc0f2d921133650aad1a8a77b905b5e908b699c40fe257ecd11eb2b2c",
+    "src/navlab_mujoco/__init__.py": "fee158df0ad63fa36bc7a5ac9dd00b22386f6b5df17768fa6786f44eb262a5d3",
+    "src/navlab_mujoco/data.py": "dc16c75441c5a53dd4988fbce3083c392ec338924c7ae4197bd297e378b16669",
+    "src/navlab_mujoco/env.py": "85e6505a80ce54d6cd6f02c7725940697b375b1997e2fe6c87ad6e1d831b9e83",
+    "src/navlab_mujoco/evaluate.py": "35a32b390da1ab681cc41b2f7c68f2dc986de5e47b315f4dfceee0383acb3e94",
+    "src/navlab_mujoco/expert.py": "b5f3d79ae7b23355f162fc19cb4bc795c20be20bee99d7ebc845ff3c4a08666e",
+    "src/navlab_mujoco/pointmass_data.py": "6dad1adbc1062a84a14c431aff2ef62399f6ab516804fa94c7b813c924825f6d",
+    "src/navlab_mujoco/pointmass_env.py": "d3ae1a8ef01004b1e4bc5390bbe54213f0f21cf6a42732e083beb018b79dbead",
+    "src/navlab_mujoco/pointmass_evaluate.py": "ecf660e1309cd12d79315ce60862c38d86d7688b344aba47dc8d84099749bb51",
+    "src/navlab_mujoco/pointmass_expert.py": "ca4f142fba17038ed2e5bb017fddc0768b1dd57fd1203c7beced31da2a4a9e12",
+    "assets/mujoco/pointmass_obstacle.xml": "96f4d93001d6b857e834b0d5ea416c2a05f3ca349f4406fcb66bc82d94e0b375",
+    "assets/mujoco/reacher2d.xml": "292aab955405b219727e07ef345b34b29ceba8b7be62e32e401e435ae6ba9441",
+    "e14_runner": "0cd05fb91631a2d862bee05edbc968ad09f07e79852e9c219fdb4d404cb3790d",
+    "run_e18_frozen_confirmation.py": "ddf49e557839a1080afd4707fb5b4e9abe31517e606dfea858fa42e2e62a26f5",
+    "run_e16_closed_loop_epochs.py": "6d2f9c658c42c95f85783ac7386077dbce4028c8fea6e8d370fbac52fa4a0933",
+    "analyze_e14.py": "fbaf496575569734432e21a11e3f18de48379295d986d71892eec1feeaba4500"
+  },
+  "project_root": "experiment",
+  "n_boot": 50000,
+  "threads": 1,
+  "budget_semantics": "expert_labels_used_not_total_oracle_calls",
+  "primary": {
+    "reference": "coverage_random_filter",
+    "comparison": "coverage_speed_cap",
+    "metric": "success",
+    "budget": 2000,
+    "epochs": [
+      120,
+      240
+    ],
+    "family_size": 2
+  },
+  "statistics": "pointwise95 for all; Bonferroni97.5 percentile for two primary contrasts; remaining contrasts exploratory",
+  "stopping_rule": "complete all fixed seeds, methods, durations and budgets regardless of outcome",
+  "training": "every fit including initialization starts from scratch; no validation-based early stopping",
+  "seed_check_scope": "recorded configs under project results only",
+  "versions": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "torch": "2.9.1+cpu",
+    "mujoco": "3.13.0"
+  }
+}

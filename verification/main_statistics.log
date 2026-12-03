@@ -1,0 +1,7 @@
+E14 finished
+E16 finished
+E17 finished
+E18 finished
+CURVE_COLUMNS ['method', 'training_seed', 'fit_index', 'labels_used', 'epoch', 'epochs_per_fit', 'training_seconds_cumulative', 'diagnostic_seconds_cumulative', 'train_ensemble_mse', 'validation_ensemble_mse', 'train_member_mse', 'validation_member_mse']
+CHECKS 125 FAILURES 0
+[]

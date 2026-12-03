@@ -1,0 +1,50 @@
+[
+  {
+    "path": "experiment/results/e14_reacher_controls_10seed_20261123/config.json",
+    "check": "all JSON values equal after only documented path normalization",
+    "passed": true
+  },
+  {
+    "path": "experiment/results/e15_reacher_baseline_diagnostics_20261124/config.json",
+    "check": "all JSON values equal after only documented path normalization",
+    "passed": true
+  },
+  {
+    "path": "experiment/results/e16_reacher_closed_loop_epochs_dev_20261124/config.json",
+    "check": "all JSON values equal after only documented path normalization",
+    "passed": true
+  },
+  {
+    "path": "experiment/results/e16_reacher_closed_loop_epochs_dev_20261124/epochs120/config.json",
+    "check": "all JSON values equal after only documented path normalization",
+    "passed": true
+  },
+  {
+    "path": "experiment/results/e17_reacher_epochs240_dev_20261124/config.json",
+    "check": "all JSON values equal after only documented path normalization",
+    "passed": true
+  },
+  {
+    "path": "experiment/results/e18_reacher_frozen_confirm_5seed_20261124/config.json",
+    "check": "all JSON values equal after only documented path normalization",
+    "passed": true
+  },
+  {
+    "path": "paper_analysis/outputs/content_audit_20261125/internal/support_effects.csv",
+    "rows": 249,
+    "changed_columns": [
+      "source_file"
+    ],
+    "check": "all other CSV cells text-identical",
+    "passed": true
+  },
+  {
+    "path": "paper_analysis/outputs/key_analysis_20261126/bootstrap_sensitivity.csv",
+    "rows": 7,
+    "changed_columns": [
+      "source"
+    ],
+    "check": "all other CSV cells text-identical",
+    "passed": true
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "validation": "passed",
+  "stage": "confirm",
+  "warning": "Intervals are approximate; 10 training seeds remain limited. No causal uniqueness claim.",
+  "budget_semantics": "expert_labels_used_not_total_oracle_calls",
+  "pairing": "independent resampling of seed rows and shared test scene columns; comparison minus reference",
+  "standard_deviation": "sample SD across training seeds, ddof=1; single-seed SD is unavailable, not zero",
+  "selection_scope": "states acquired since previous budget checkpoint; initial demos excluded",
+  "family_intervals": "primary nominal95%; secondary Bonferroni percentile intervals, approximate family95%",
+  "secondary_family_size": 41,
+  "bootstrap_seed": 20261123,
+  "n_boot": 50000,
+  "input_sha256": {
+    "config.json": "c56d94b422b9738fa2e1cfcd62d907a6131721e0a456e67ac1eec99f6c78c83e",
+    "rows.csv": "ae383062ddb2a50a70f69526e8199b115e8ca2c6f2549d239bf39fcca1d02197",
+    "episodes.csv": "bbce7ab3964e34960da6d3f7ae37faf790c8a8d703949a66c16ad7607e56646b",
+    "selection_log.csv": "590a35ac1fad623f76d17370e7a0ebf07e85484e0e22d504d8dbeb0c700ff9af",
+    "round_audit.csv": "308c62b39b207b37b1421326bf97abef8c34a21c41b8c2581c9ede119a3f42b4"
+  }
+}

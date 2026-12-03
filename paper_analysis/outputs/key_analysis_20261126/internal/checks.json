@@ -1,0 +1,118 @@
+[
+  {
+    "check": "E14 complete paired grid and episode-to-seed means",
+    "pass": true
+  },
+  {
+    "check": "E18 complete paired grid and episode-to-seed means",
+    "pass": true
+  },
+  {
+    "check": "E17 complete paired grid and episode-to-seed means",
+    "pass": true
+  },
+  {
+    "check": "E14_60_SC_RF reproduces original intervals",
+    "pass": true,
+    "max_abs_delta_fraction": 2.7755575615628914e-17
+  },
+  {
+    "check": "E18_120_SC_RF reproduces original intervals",
+    "pass": true,
+    "max_abs_delta_fraction": 9.71445146547012e-17
+  },
+  {
+    "check": "E18_240_SC_RF reproduces original intervals",
+    "pass": true,
+    "max_abs_delta_fraction": 6.938893903907228e-18
+  },
+  {
+    "check": "E14_60_SC_Random reproduces original intervals",
+    "pass": true,
+    "max_abs_delta_fraction": 9.71445146547012e-17
+  },
+  {
+    "check": "E18_120_SC_Random reproduces original intervals",
+    "pass": true,
+    "max_abs_delta_fraction": 3.469446951953614e-18
+  },
+  {
+    "check": "E18_240_SC_Random reproduces original intervals",
+    "pass": true,
+    "max_abs_delta_fraction": 9.71445146547012e-17
+  },
+  {
+    "check": "E17_interaction_SC_Cov_240_minus_120 reproduces original intervals",
+    "pass": true,
+    "max_abs_delta_fraction": 9.71445146547012e-17
+  },
+  {
+    "check": "all input hashes unchanged after analysis",
+    "pass": true
+  },
+  {
+    "check": "E18_120_SC_RF seed-only endpoints versus exact bootstrap probability distribution",
+    "pass": true,
+    "number_of_equiprobable_ordered_resamples": 3125,
+    "reference_quantile": "generalized inverse of exact finite bootstrap CDF; do not apply sample interpolation to just 27 enumerated support draws",
+    "max_abs_delta_pp": 8.881784197001252e-16,
+    "exact_endpoints_pp": [
+      0.8,
+      3.6,
+      0.6,
+      3.8
+    ]
+  },
+  {
+    "check": "E18_240_SC_RF seed-only endpoints versus exact bootstrap probability distribution",
+    "pass": true,
+    "number_of_equiprobable_ordered_resamples": 3125,
+    "reference_quantile": "generalized inverse of exact finite bootstrap CDF; do not apply sample interpolation to just 27 enumerated support draws",
+    "max_abs_delta_pp": 1.7763568394002505e-15,
+    "exact_endpoints_pp": [
+      -1.6,
+      7.6,
+      -2.0,
+      7.8
+    ]
+  },
+  {
+    "check": "E18_120_SC_Random seed-only endpoints versus exact bootstrap probability distribution",
+    "pass": true,
+    "number_of_equiprobable_ordered_resamples": 3125,
+    "reference_quantile": "generalized inverse of exact finite bootstrap CDF; do not apply sample interpolation to just 27 enumerated support draws",
+    "max_abs_delta_pp": 2.220446049250313e-16,
+    "exact_endpoints_pp": [
+      -0.2,
+      5.4,
+      -0.2,
+      5.4
+    ]
+  },
+  {
+    "check": "E18_240_SC_Random seed-only endpoints versus exact bootstrap probability distribution",
+    "pass": true,
+    "number_of_equiprobable_ordered_resamples": 3125,
+    "reference_quantile": "generalized inverse of exact finite bootstrap CDF; do not apply sample interpolation to just 27 enumerated support draws",
+    "max_abs_delta_pp": 2.220446049250313e-16,
+    "exact_endpoints_pp": [
+      -0.9999999999999998,
+      9.4,
+      -0.9999999999999998,
+      9.4
+    ]
+  },
+  {
+    "check": "E17_interaction_SC_Cov_240_minus_120 seed-only endpoints versus exact bootstrap probability distribution",
+    "pass": true,
+    "number_of_equiprobable_ordered_resamples": 27,
+    "reference_quantile": "generalized inverse of exact finite bootstrap CDF; do not apply sample interpolation to just 27 enumerated support draws",
+    "max_abs_delta_pp": 0.0,
+    "exact_endpoints_pp": [
+      -12.0,
+      2.0,
+      -12.0,
+      2.0
+    ]
+  }
+]

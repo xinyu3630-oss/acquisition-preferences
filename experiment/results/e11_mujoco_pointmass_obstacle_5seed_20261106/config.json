@@ -1,0 +1,36 @@
+{
+  "seeds": [
+    20,
+    21,
+    22,
+    23,
+    24
+  ],
+  "initial_demos": 20,
+  "budgets": [
+    1000,
+    2000,
+    3000
+  ],
+  "query_batch": 100,
+  "candidate_episodes": 30,
+  "ensemble_size": 3,
+  "epochs": 60,
+  "eval_seed_base": 80000,
+  "eval_episodes": 100,
+  "methods": [
+    "random",
+    "coverage",
+    "coverage_speed_cap",
+    "coverage_dual_cap"
+  ],
+  "difficulty_quantile": 0.8,
+  "method_rng_offsets": {
+    "random": 1,
+    "coverage": 2,
+    "coverage_speed_cap": 3,
+    "coverage_dual_cap": 5
+  },
+  "task": "MuJoCo PointMass-ObstacleNav",
+  "speed_definition": "Euclidean norm of planar velocity"
+}

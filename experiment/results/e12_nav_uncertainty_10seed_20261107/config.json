@@ -1,0 +1,33 @@
+{
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "initial_demos": 20,
+  "budgets": [
+    2000,
+    3000,
+    5000
+  ],
+  "query_batch": 100,
+  "candidate_episodes": 10,
+  "ensemble_size": 3,
+  "epochs": 100,
+  "eval_seed_base": 20000,
+  "eval_episodes": 50,
+  "methods": [
+    "random",
+    "uncertainty",
+    "coverage"
+  ],
+  "hybrid_multiplier": 3,
+  "expert_label_noise": 0.0
+}

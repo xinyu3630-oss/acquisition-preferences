@@ -1,0 +1,50 @@
+[
+  {
+    "file": "common_pool_checks.csv",
+    "rows": 20,
+    "comparison": "raw-log reconstruction matches archived output within 1e-12",
+    "passed": true
+  },
+  {
+    "file": "first_round_selected_records.csv",
+    "rows": 8000,
+    "comparison": "raw-log reconstruction matches archived output within 1e-12",
+    "passed": true
+  },
+  {
+    "file": "first_round_seed_means.csv",
+    "rows": 240,
+    "comparison": "raw-log reconstruction matches archived output within 1e-12",
+    "passed": true
+  },
+  {
+    "file": "first_round_summary.csv",
+    "rows": 36,
+    "comparison": "raw-log reconstruction matches archived output within 1e-12",
+    "passed": true
+  },
+  {
+    "file": "first_round_paired_seed_differences.csv",
+    "rows": 180,
+    "comparison": "raw-log reconstruction matches archived output within 1e-12",
+    "passed": true
+  },
+  {
+    "file": "first_round_paired_summary.csv",
+    "rows": 27,
+    "comparison": "raw-log reconstruction matches archived output within 1e-12",
+    "passed": true
+  },
+  {
+    "file": "bootstrap_sensitivity.csv",
+    "rows": 7,
+    "comparison": "episode-level reconstruction matches archived output within 1e-12",
+    "passed": true
+  },
+  {
+    "file": "paired_seed_differences.csv",
+    "rows": 43,
+    "comparison": "episode-level reconstruction matches archived output within 1e-12",
+    "passed": true
+  }
+]

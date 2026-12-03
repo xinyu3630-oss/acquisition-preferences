@@ -1,0 +1,21 @@
+cohort,epochs,training_seed,pool_size,initial_labels,first_batch_labels,pool_obs_sha256,unique_logged_indices,all_six_methods_same_pool,common_initial_history_basis
+E14,60,100,2362,415,100,5d5f55ede88d2b381d9a82980bb198534539085afec178d93421e12cb238bda1,373,True,same deterministic expert demonstration routine and seed; recorded initial count; history vectors not archived
+E14,60,101,2575,435,100,d4c9f3036def06b0cac973800a9e4109ea13736d9b2f36687f4adf18302294dc,388,True,same deterministic expert demonstration routine and seed; recorded initial count; history vectors not archived
+E14,60,102,2785,367,100,7164945c533786a93c96a633af0226f864ce35b936c0973ef4059c3c36fa11ab,380,True,same deterministic expert demonstration routine and seed; recorded initial count; history vectors not archived
+E14,60,103,2898,445,100,31c21e0b39391e45292d8a761a8a1e6a029318d3c91401255a347fe05b7b58d8,382,True,same deterministic expert demonstration routine and seed; recorded initial count; history vectors not archived
+E14,60,104,3000,405,100,50ce608575511e48642c09f8181a450cad354b1145cd0349ac428b217ed47ae4,370,True,same deterministic expert demonstration routine and seed; recorded initial count; history vectors not archived
+E14,60,105,3000,403,100,966dfe064c780466a685e21fbea8a0620338c41a505880ff6a26be37417a1a90,385,True,same deterministic expert demonstration routine and seed; recorded initial count; history vectors not archived
+E14,60,106,2836,432,100,a60fe0e7f8329edc0c7511926f3c670b2012200e0f8d6b20af2ee945e2c972ef,403,True,same deterministic expert demonstration routine and seed; recorded initial count; history vectors not archived
+E14,60,107,2620,386,100,7aa16f38e13707118c0a98f3f1c54c2b4dd23d0f93e08991e89dcf7f3a9dd8d1,413,True,same deterministic expert demonstration routine and seed; recorded initial count; history vectors not archived
+E14,60,108,2674,382,100,c18a8e6310649a286942f72d3eff63c371936d54668ce7b8b9bfb0dff63a64ab,389,True,same deterministic expert demonstration routine and seed; recorded initial count; history vectors not archived
+E14,60,109,3000,394,100,32eb91b19d124a2b6ea4d142f260d4ff4394b00bc9b61452465efc7501c5db04,375,True,same deterministic expert demonstration routine and seed; recorded initial count; history vectors not archived
+E18,120,300,2759,436,100,add8c73d8261c4b2d8b31a67299f39bfa196a10704733b2fb56bcae0cdfb2ae5,385,True,same deterministic expert demonstration routine and seed; recorded initial count; history vectors not archived
+E18,120,301,2680,421,100,8320f0d5431e138e3c78bbbb3ae882226ab4703be72806e10324165375f11217,401,True,same deterministic expert demonstration routine and seed; recorded initial count; history vectors not archived
+E18,120,302,2672,424,100,cdc71ae7ab6d2ff0960d38d24d62088d725a2b0e96d41f430c17a17fa90720e7,409,True,same deterministic expert demonstration routine and seed; recorded initial count; history vectors not archived
+E18,120,303,2668,397,100,b168cd264c74f4065dbbed6b1f77fc680ea51ad396d474eaaa28448a259e05b4,409,True,same deterministic expert demonstration routine and seed; recorded initial count; history vectors not archived
+E18,120,304,2686,408,100,57d8187f4a11a5894e3afa89d74ec43afb8534fb33d1c734638ddb50cbd7a15f,398,True,same deterministic expert demonstration routine and seed; recorded initial count; history vectors not archived
+E18,240,300,2496,436,100,72d73ce9e80dfaee1cfa4aae455731ca17665f419e870a8eed6f1ce8baf8cc6b,425,True,same deterministic expert demonstration routine and seed; recorded initial count; history vectors not archived
+E18,240,301,2569,421,100,0067d334c01071239cf7446a6bb28d0b396852557f7a7b68d1e65ca09f5ec361,373,True,same deterministic expert demonstration routine and seed; recorded initial count; history vectors not archived
+E18,240,302,2896,424,100,7bcfa95ba12957b6a55a3d0c15d31381b0df80ffca24510c4325f3c6581746dc,389,True,same deterministic expert demonstration routine and seed; recorded initial count; history vectors not archived
+E18,240,303,2648,397,100,f1418f21ce4ccc605dfeea6e7c3ef5098761d3b6fb685d72a3ba89ee73946127,398,True,same deterministic expert demonstration routine and seed; recorded initial count; history vectors not archived
+E18,240,304,2725,408,100,ec3e655367d18cf98bb64a46109b31671f7dd006a4eb0a1ed8187fcad8f2a4af,402,True,same deterministic expert demonstration routine and seed; recorded initial count; history vectors not archived

@@ -1,0 +1,14 @@
+{
+  "text_files_scanned_before_report": 218,
+  "categories": [
+    "personal_unix_paths",
+    "machine_local_file_uri",
+    "windows_profile",
+    "known_private_email",
+    "common_credential_prefix",
+    "private_key_marker"
+  ],
+  "matches": [],
+  "binary_metadata_checks": 16,
+  "status": "no matches for the listed targeted categories"
+}

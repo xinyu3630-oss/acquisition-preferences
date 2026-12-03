@@ -1,0 +1,15 @@
+{
+  "status": "post_hoc_descriptive_diagnostic",
+  "purpose": "Check whether logged Coverage acquisition preferences already occur in the first batch on verified common candidate pools, before method-specific acquisition changes later policies.",
+  "scope_fixed_before_new_metric_summaries": true,
+  "cohorts": ["E14: seeds 100–109, 60 epochs", "E18: seeds 300–304, 120 epochs", "E18: seeds 300–304, 240 epochs"],
+  "round": 1,
+  "selected_batch_size": 100,
+  "integrity_checks": ["All six methods have the same pool observation hash, pool size, pool scalar means, initial label count and kernel bandwidth within seed and duration", "Shared selected indices have matching diagnostics", "Selection indices and batch counts are valid", "Archived source hashes match inspected source files"],
+  "reported_methods": ["Random", "Coverage", "RandomFilter", "SpeedCap"],
+  "metrics": ["joint-speed norm", "target distance", "pre-batch nearest-history novelty"],
+  "summaries": ["Mean selected value per seed", "Selected-to-full-pool mean ratio per seed", "Paired seed differences: Coverage minus Random; RandomFilter minus Random; SpeedCap minus RandomFilter", "Descriptive seed ranges and sign counts"],
+  "inference": "No new p-values or confidence intervals; no additional primary comparisons; no pooling cohorts or treating E18 durations as independent seeds.",
+  "geometry_limit": "Full candidate observations and labeled histories were not found in E14/E18 files. This is a shared-pool selection diagnostic from recorded scalar geometry, not a coordinate-ablation replay or attribution of distance to speed coordinates.",
+  "exclusions": ["No training", "No new rollouts", "No original-file modification", "No use of E15 validation trajectories as original acquisition pools", "No downstream performance or label-value causal claim", "No selection of favorable rounds, seeds, or durations"]
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "path": "experiment/results/e15_reacher_baseline_diagnostics_20261124/validation_seed211.npz",
+    "type": "NPZ contains only numeric arrays",
+    "passed": true
+  },
+  {
+    "path": "experiment/results/e15_reacher_baseline_diagnostics_20261124/validation_seed210.npz",
+    "type": "NPZ contains only numeric arrays",
+    "passed": true
+  },
+  {
+    "path": "experiment/results/e15_reacher_baseline_diagnostics_20261124/validation_seed212.npz",
+    "type": "NPZ contains only numeric arrays",
+    "passed": true
+  },
+  {
+    "path": "paper_analysis/outputs/key_analysis_20261126/internal/E18_240_SC_Random_paired_matrix.npz",
+    "type": "NPZ contains only numeric arrays",
+    "passed": true
+  },
+  {
+    "path": "paper_analysis/outputs/key_analysis_20261126/internal/E18_120_SC_Random_paired_matrix.npz",
+    "type": "NPZ contains only numeric arrays",
+    "passed": true
+  },
+  {
+    "path": "paper_analysis/outputs/key_analysis_20261126/internal/E18_120_SC_RF_paired_matrix.npz",
+    "type": "NPZ contains only numeric arrays",
+    "passed": true
+  },
+  {
+    "path": "paper_analysis/outputs/key_analysis_20261126/internal/E18_240_SC_RF_paired_matrix.npz",
+    "type": "NPZ contains only numeric arrays",
+    "passed": true
+  },
+  {
+    "path": "paper_analysis/outputs/key_analysis_20261126/internal/E14_60_SC_Random_paired_matrix.npz",
+    "type": "NPZ contains only numeric arrays",
+    "passed": true
+  },
+  {
+    "path": "paper_analysis/outputs/key_analysis_20261126/internal/E17_interaction_SC_Cov_240_minus_120_paired_matrix.npz",
+    "type": "NPZ contains only numeric arrays",
+    "passed": true
+  },
+  {
+    "path": "paper_analysis/outputs/key_analysis_20261126/internal/E14_60_SC_RF_paired_matrix.npz",
+    "type": "NPZ contains only numeric arrays",
+    "passed": true
+  },
+  {
+    "path": "paper_analysis/outputs/six_page_layout_20261126/internal/figures/performance.png",
+    "type": "PNG metadata",
+    "passed": true
+  },
+  {
+    "path": "paper_analysis/outputs/six_page_layout_20261126/internal/figures/performance.pdf",
+    "type": "PDF metadata",
+    "passed": true
+  },
+  {
+    "path": "paper_analysis/outputs/six_page_layout_20261126/internal/figures/primary.pdf",
+    "type": "PDF metadata",
+    "passed": true
+  },
+  {
+    "path": "paper_analysis/outputs/six_page_layout_20261126/internal/figures/primary.png",
+    "type": "PNG metadata",
+    "passed": true
+  },
+  {
+    "path": "paper_analysis/outputs/six_page_layout_20261126/internal/figures/effects.png",
+    "type": "PNG metadata",
+    "passed": true
+  },
+  {
+    "path": "paper_analysis/outputs/six_page_layout_20261126/internal/figures/effects.pdf",
+    "type": "PDF metadata",
+    "passed": true
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "initial_demos": 20,
+  "budgets": [
+    1000,
+    2000,
+    3000
+  ],
+  "query_batch": 100,
+  "candidate_episodes": 20,
+  "ensemble_size": 3,
+  "epochs": 60,
+  "eval_seed_base": 40000,
+  "eval_episodes": 100,
+  "methods": [
+    "coverage_speed_cap"
+  ],
+  "hybrid_multiplier": 3,
+  "difficulty_quantile": 0.9,
+  "method_rng_offsets": {
+    "coverage_speed_cap": 7
+  }
+}

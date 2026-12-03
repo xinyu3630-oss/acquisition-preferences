@@ -1,0 +1,20 @@
+{
+  "validation": "passed",
+  "n_boot": 10000,
+  "bootstrap_seed": 20261124,
+  "stage": "development_only",
+  "intervals": "pointwise percentile 95%, no multiple-comparison correction; exploratory only",
+  "pairing": "resample training seed rows and shared test scene columns independently",
+  "units": "success differences are fractions (multiply by 100 for percentage points); distance in metres",
+  "sd": "sample standard deviation across training seeds, ddof=1; undefined for one seed",
+  "interaction": "(comparison-reference) at higher epochs minus (comparison-reference) at lower epochs",
+  "selection": "average acquired states within each checkpoint interval per seed, then across seeds",
+  "warning": "Development seeds/scenes reused from E15, not independent confirmation or proof of convergence.",
+  "input_sha256": {
+    "config.json": "82c62ec0c19f07284de8dee3d28aa11f0e3fb065cca33ede80d22636c8eb4383",
+    "rows.csv": "a03254876542b330b1fd31e3115cf2aa765110e284f87af4ec144ffcec6862e7",
+    "episodes.csv": "33d28bcc7b569f221828c38258dcf305ba4f8246b51c018c7e991703587c80fc",
+    "selection_log.csv": "8110c97c76874091b7d1018370bed5c88daf8c3107cb1a7dad6107544d8a0dbf",
+    "round_audit.csv": "15869a19994ffe9ffcf3f49926af227182b650ca9fa7db84311c5afbc8cc58b3"
+  }
+}

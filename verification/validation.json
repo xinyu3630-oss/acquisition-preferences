@@ -1,0 +1,39 @@
+{
+  "python": "3.12.14",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "matplotlib": "3.11.2"
+  },
+  "steps": [
+    {
+      "step": "source_integrity",
+      "returncode": 0
+    },
+    {
+      "step": "tables",
+      "returncode": 0
+    },
+    {
+      "step": "main_statistics",
+      "returncode": 0
+    },
+    {
+      "step": "same_pool",
+      "returncode": 0
+    },
+    {
+      "step": "sensitivity",
+      "returncode": 0
+    },
+    {
+      "step": "figures",
+      "returncode": 0
+    },
+    {
+      "step": "source_integrity_after",
+      "returncode": 0
+    }
+  ],
+  "scope": "saved-record analyses; no training; supporting-task confidence intervals are read from archived results, not rerun"
+}
