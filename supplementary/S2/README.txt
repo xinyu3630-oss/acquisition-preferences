@@ -1,7 +1,7 @@
 S2 File: Numerical records and reproducible post hoc analysis
 Updated supplement, 5 December 2026
 
-Companion to S1 File and the revised manuscript. No new policy training was performed. A separate post hoc evaluation of the unchanged scripted experts on five fixed scene sets has been added; it comprises 450 episodes. The original release remains at https://doi.org/10.5281/zenodo.24775089 (version 1.0.0). This supplement is a separate revision artifact and has not been uploaded to that deposit.
+Companion to S1 File and the revised manuscript. No new policy training was performed. A separate post hoc evaluation of the unchanged scripted experts on five fixed scene sets has been added; it comprises 450 episodes. The original release remains at https://doi.org/10.5281/zenodo.24775089 (version 1.0.0). The expanded supplement, including the expert evaluation, was archived in version 1.1.0 (https://doi.org/10.5281/zenodo.24851308); it is absent from the fixed version 1.0.0 archive. This submission copy clarifies the two README files and updates manifest_sha256.json. All other files remain byte-identical to the version 1.1.0 supplement.
 
 ARCHIVED RECORDS
 archived_file_mapping.json maps byte-identical CSV copies to their paths in the original release. Original estimates, interval endpoints, analysis roles and units are retained. Success means and differences in these archived CSVs are proportions unless their original column explicitly specifies otherwise; multiply proportions by 100 for percentages or percentage points. Final distances are in metres. Consult S1 for analysis families and sign conventions.
@@ -27,3 +27,6 @@ The original release's ownership and file-level licences continue to apply to co
 
 EXPERT REFERENCE EVALUATION
 expert_evaluation/ contains the five-set fixed protocol, evaluation code, 450 episode records, per-set summaries, execution manifest, and record-verification report. See expert_evaluation/README.txt for reproduction and units. These new measurements are separate from the archived learned-policy experiments and do not alter their original estimates or intervals.
+
+REPORTING CLARIFICATIONS
+S1 Tables A and D report oracle_cache_calls_mean from E14A_summary.csv and E18_summary.csv: mean cumulative initial demonstration actions plus all candidate-pool actions through each budget. These counts are not total study-wide expert access or human annotation cost. Table E also displays the existing success interaction rows from E18_paired_effects.csv, defined as (SpeedCap minus RandomFilter at 240 epochs) minus the corresponding effect at 120 epochs. Their intervals are pointwise 95%, exploratory and unadjusted for multiplicity. No new estimates or intervals were calculated.
