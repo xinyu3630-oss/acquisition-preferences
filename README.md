@@ -70,7 +70,7 @@ The revised supporting files and current five-figure sequence are in [supplement
 
 ## Release status
 
-Current release: [v1.1.0](https://github.com/xinyu3630-oss/acquisition-preferences/releases/tag/v1.1.0). Citation metadata are in `CITATION.cff`; Zenodo metadata are in `.zenodo.json`. The Zenodo license category summarizes the separate licenses described above.
+Current release: [v1.1.0](https://github.com/xinyu3630-oss/acquisition-preferences/releases/tag/v1.1.0). Archived version DOI: [10.5281/zenodo.24851308](https://doi.org/10.5281/zenodo.24851308). Cite this version-specific DOI for the revised supporting materials and expert evaluation. Citation metadata are in `CITATION.cff`; Zenodo metadata are in `.zenodo.json`. The Zenodo license category summarizes the separate licenses described above.
 
 Repository: [https://github.com/xinyu3630-oss/acquisition-preferences](https://github.com/xinyu3630-oss/acquisition-preferences).
 
