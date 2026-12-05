@@ -1,9 +1,9 @@
-# Publication steps
+# Release status and checks
 
-The user has confirmed the public scope, acceptance of commercial reuse and modification, and authority to license. Code is licensed under MIT; research data, figures and narrative documentation under CC BY 4.0. See the root license files and provenance/license_scope.json for exact scope. Third-party materials retain their own terms.
+The user confirmed public code/data scope and authority to license. MIT covers code; CC BY 4.0 covers data, figures and documentation. Exact file assignments are in provenance/license_scope.json; third-party terms remain applicable.
 
-1. Repository: https://github.com/xinyu3630-oss/acquisition-preferences. Fixed release: v1.0.0; Zenodo: https://doi.org/10.5281/zenodo.24775089.
-2. Cite the version-specific DOI above for this archived release.
-3. Update the manuscript data-availability statement using those verified addresses and the documented missing-array/model boundaries.
+The v1.1.0 release adds S1, S2, the current five-figure sequence and the 450-episode post hoc expert evaluation. Original v1.0.0 scientific files are preserved byte for byte. S1 and S2 numerical statements were checked against the saved records. The S2 member manifest and root package manifest cover the distributed files. The relocated expert input/configuration check and budget-analysis replay are verified separately from the original analyses. No new training or full independent expert rerun is claimed.
 
-Technical verification covers the saved-record analysis described in VALIDATION.md. The license update changes documentation and licensing metadata only. Full training and a fresh dependency installation were not performed. Zenodo v1.0.0 is publicly available at https://doi.org/10.5281/zenodo.24775089.
+GitHub: https://github.com/xinyu3630-oss/acquisition-preferences/releases/tag/v1.1.0
+
+Historical v1.0.0 DOI: https://doi.org/10.5281/zenodo.24775089. This remains the citation for the original fixed archive, not the new expert records. New-version DOI confirmation is recorded separately after Zenodo processing.

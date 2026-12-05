@@ -1,0 +1,22 @@
+{
+  "E14A_summary.csv": "experiment/results/e14_reacher_controls_analysis_20261123/summary.csv",
+  "E14A_paired_analysis.csv": "experiment/results/e14_reacher_controls_analysis_20261123/paired_analysis.csv",
+  "E14A_paired_seed_differences.csv": "experiment/results/e14_reacher_controls_analysis_20261123/paired_seed_differences.csv",
+  "E16_summary.csv": "experiment/results/e16_reacher_closed_loop_epochs_dev_20261124/summary.csv",
+  "E16_paired_effects.csv": "experiment/results/e16_reacher_closed_loop_epochs_dev_20261124/paired_effects.csv",
+  "E16_paired_seed_differences.csv": "experiment/results/e16_reacher_closed_loop_epochs_dev_20261124/paired_seed_differences.csv",
+  "E17_summary.csv": "experiment/results/e17_reacher_epochs240_dev_20261124/summary.csv",
+  "E17_paired_effects.csv": "experiment/results/e17_reacher_epochs240_dev_20261124/paired_effects.csv",
+  "E17_paired_seed_differences.csv": "experiment/results/e17_reacher_epochs240_dev_20261124/paired_seed_differences.csv",
+  "E18_summary.csv": "experiment/results/e18_reacher_frozen_confirm_5seed_20261124/summary.csv",
+  "E18_paired_effects.csv": "experiment/results/e18_reacher_frozen_confirm_5seed_20261124/paired_effects.csv",
+  "E18_paired_seed_differences.csv": "experiment/results/e18_reacher_frozen_confirm_5seed_20261124/paired_seed_differences.csv",
+  "PointNav_baseline_summary.csv": "experiment/results/e12_nav_uncertainty_10seed_20261107/summary.csv",
+  "PointNav_baseline_paired_analysis.csv": "experiment/results/e12_nav_uncertainty_10seed_20261107/paired_analysis.csv",
+  "PointNav_ablation_summary.csv": "experiment/results/e6_coverage_ablation_5seed/summary.csv",
+  "PointNav_ablation_paired_analysis.csv": "experiment/results/e6_coverage_ablation_5seed/paired_analysis.csv",
+  "PointMass_baseline_summary.csv": "experiment/results/e12_pointmass_uncertainty_10seed_20261107/summary.csv",
+  "PointMass_baseline_paired_analysis.csv": "experiment/results/e12_pointmass_uncertainty_10seed_20261107/paired_analysis.csv",
+  "PointMass_filter_summary.csv": "experiment/results/e11_mujoco_pointmass_obstacle_5seed_20261106/summary.csv",
+  "PointMass_filter_paired_analysis.csv": "experiment/results/e11_mujoco_pointmass_obstacle_5seed_20261106/paired_analysis.csv"
+}

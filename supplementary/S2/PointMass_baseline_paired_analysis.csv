@@ -1,0 +1,46 @@
+reference,comparison,budget,metric,metric_label,beneficial_direction,mean_diff_comparison_minus_reference,ci95_low,ci95_high,bootstrap_probability_better,n_training_seeds,n_test_scenes,n_paired_observations
+random,coverage,1000,success,Success rate,higher,0.053,0.006,0.1,0.98485,10,100,1000
+random,coverage,1000,collision,Collision rate,lower,-0.079,-0.117,-0.042,0.99995,10,100,1000
+random,coverage,1000,spl,SPL,higher,0.04897241324226621,0.003656961838661656,0.09547934967062277,0.98215,10,100,1000
+random,coverage,1000,final_distance,Final distance (m),lower,-0.10642877267159116,-0.1745258274075105,-0.04412464414314951,0.99955,10,100,1000
+random,coverage,1000,timeout,Timeout rate,lower,0.026,-0.002,0.055,0.0338,10,100,1000
+random,coverage,2000,success,Success rate,higher,0.038,0.002,0.076,0.97905,10,100,1000
+random,coverage,2000,collision,Collision rate,lower,-0.039,-0.075,-0.004,0.98335,10,100,1000
+random,coverage,2000,spl,SPL,higher,0.034607888604075904,-0.0008693502297577104,0.07063163997918069,0.97185,10,100,1000
+random,coverage,2000,final_distance,Final distance (m),lower,-0.03501586349044376,-0.0969359732683265,0.032688387631388933,0.86155,10,100,1000
+random,coverage,2000,timeout,Timeout rate,lower,0.001,-0.004,0.008,0.2308,10,100,1000
+random,coverage,3000,success,Success rate,higher,0.037,0.004,0.071,0.98425,10,100,1000
+random,coverage,3000,collision,Collision rate,lower,-0.037,-0.073,-0.004,0.98345,10,100,1000
+random,coverage,3000,spl,SPL,higher,0.03424342207481806,0.002368112487171731,0.06776669084280686,0.98225,10,100,1000
+random,coverage,3000,final_distance,Final distance (m),lower,-0.035830157364280836,-0.09499663899637224,0.023362343816016512,0.9003,10,100,1000
+random,coverage,3000,timeout,Timeout rate,lower,0.0,-0.004,0.004,0.2256,10,100,1000
+coverage,uncertainty,1000,success,Success rate,higher,-0.113,-0.17,-0.055,0.00015,10,100,1000
+coverage,uncertainty,1000,collision,Collision rate,lower,0.066,0.024,0.109,0.00085,10,100,1000
+coverage,uncertainty,1000,spl,SPL,higher,-0.1153102467616865,-0.17303859532455368,-0.05872228234122792,5e-05,10,100,1000
+coverage,uncertainty,1000,final_distance,Final distance (m),lower,0.11090503584504163,0.04079985537088101,0.1884995913253729,0.00105,10,100,1000
+coverage,uncertainty,1000,timeout,Timeout rate,lower,0.047,0.007,0.087,0.01085,10,100,1000
+coverage,uncertainty,2000,success,Success rate,higher,-0.018,-0.054,0.016,0.14165,10,100,1000
+coverage,uncertainty,2000,collision,Collision rate,lower,0.014,-0.019,0.049,0.1854,10,100,1000
+coverage,uncertainty,2000,spl,SPL,higher,-0.021381486450129685,-0.05650284219806889,0.012427711765626574,0.1028,10,100,1000
+coverage,uncertainty,2000,final_distance,Final distance (m),lower,0.018767735745277653,-0.040309996557415156,0.07842094017936985,0.2585,10,100,1000
+coverage,uncertainty,2000,timeout,Timeout rate,lower,0.004,-0.002,0.014,0.05445,10,100,1000
+coverage,uncertainty,3000,success,Success rate,higher,-0.026,-0.057,0.002,0.03035,10,100,1000
+coverage,uncertainty,3000,collision,Collision rate,lower,0.026,-0.002,0.058,0.0312,10,100,1000
+coverage,uncertainty,3000,spl,SPL,higher,-0.027234327138185816,-0.05790664163120431,-0.0009755547200323319,0.02085,10,100,1000
+coverage,uncertainty,3000,final_distance,Final distance (m),lower,0.03832446866389441,-0.004380104632765594,0.08968503693047163,0.04,10,100,1000
+coverage,uncertainty,3000,timeout,Timeout rate,lower,0.0,-0.005,0.006,0.3027,10,100,1000
+random,uncertainty,1000,success,Success rate,higher,-0.06,-0.116,-0.005,0.0154,10,100,1000
+random,uncertainty,1000,collision,Collision rate,lower,-0.013,-0.057,0.029,0.7145,10,100,1000
+random,uncertainty,1000,spl,SPL,higher,-0.06633783351942026,-0.12026602019743728,-0.012344684090818929,0.00765,10,100,1000
+random,uncertainty,1000,final_distance,Final distance (m),lower,0.004476263173450466,-0.06662387196359486,0.07207836111245067,0.43965,10,100,1000
+random,uncertainty,1000,timeout,Timeout rate,lower,0.073,0.038,0.112,0.0002,10,100,1000
+random,uncertainty,2000,success,Success rate,higher,0.02,-0.025,0.063,0.81245,10,100,1000
+random,uncertainty,2000,collision,Collision rate,lower,-0.025,-0.067,0.018,0.8761,10,100,1000
+random,uncertainty,2000,spl,SPL,higher,0.013226402153946226,-0.030612342416548203,0.056683739533825495,0.7374,10,100,1000
+random,uncertainty,2000,final_distance,Final distance (m),lower,-0.016248127745166124,-0.08657996506633042,0.05754832698354043,0.6837,10,100,1000
+random,uncertainty,2000,timeout,Timeout rate,lower,0.005,-0.002,0.017,0.0662,10,100,1000
+random,uncertainty,3000,success,Success rate,higher,0.011,-0.025,0.048,0.7199,10,100,1000
+random,uncertainty,3000,collision,Collision rate,lower,-0.011,-0.048,0.026,0.7231,10,100,1000
+random,uncertainty,3000,spl,SPL,higher,0.007009094936632242,-0.02897704297560534,0.043410402817441414,0.6545,10,100,1000
+random,uncertainty,3000,final_distance,Final distance (m),lower,0.0024943112996135735,-0.058995759014921545,0.06616429738014361,0.47485,10,100,1000
+random,uncertainty,3000,timeout,Timeout rate,lower,0.0,-0.006,0.005,0.3134,10,100,1000

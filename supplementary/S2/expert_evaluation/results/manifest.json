@@ -1,0 +1,83 @@
+{
+  "status": "complete",
+  "mode": "full_evaluation",
+  "started_utc": "2026-12-04T15:48:26.595610+00:00",
+  "experiment_root": "/home/nono/.codex/.chatgpt-projects/g-p-6aeaec442a9081918c26919b6d62df70/outputs/github_upload_20261203/acquisition-preferences/experiment",
+  "python_executable": "/home/nono/文档/ChatGPT/New project/embodied-nav-lab/.venv/bin/python",
+  "script_sha256": "edfe604b12c0202592371514f3fe9591a00f1c4256e3752ea394609e2afc7fc0",
+  "protocol_sha256": "ce78cb25c63100bcf8b53c15ab00a4e7065537eb5b1536b8d5dda91cb7fd4a74",
+  "evaluation_type": "post_hoc_scripted_expert_reference",
+  "mean_steps_denominator": "all evaluated scenes, including failures and timeouts",
+  "uncertainty_intervals": "not computed",
+  "collision_not_applicable": "Reacher collision fields are empty/null, not measured zeros",
+  "source_sha256": {
+    "src/navlab/env.py": "5cfd3fc55e568767a4ace79b0e712683ac723704f5c3271b9ed28125790c36fc",
+    "src/navlab/planner.py": "ae4302701f9adc3b771891c000e88feef83288c4f301cd2df5308975bd683c37",
+    "src/navlab/data.py": "fa0c6d119ef4d668571436cc0f565e0389a35f9258ecdd9a32e457aeaa12ef22",
+    "src/navlab/evaluate.py": "ce5640e474d32aefaf769de323a99915493296adc7c0f6ea98ea918ecd5185a5",
+    "src/navlab_mujoco/env.py": "85e6505a80ce54d6cd6f02c7725940697b375b1997e2fe6c87ad6e1d831b9e83",
+    "src/navlab_mujoco/expert.py": "b5f3d79ae7b23355f162fc19cb4bc795c20be20bee99d7ebc845ff3c4a08666e",
+    "src/navlab_mujoco/data.py": "dc16c75441c5a53dd4988fbce3083c392ec338924c7ae4197bd297e378b16669",
+    "src/navlab_mujoco/evaluate.py": "35a32b390da1ab681cc41b2f7c68f2dc986de5e47b315f4dfceee0383acb3e94",
+    "src/navlab_mujoco/pointmass_env.py": "d3ae1a8ef01004b1e4bc5390bbe54213f0f21cf6a42732e083beb018b79dbead",
+    "src/navlab_mujoco/pointmass_expert.py": "ca4f142fba17038ed2e5bb017fddc0768b1dd57fd1203c7beced31da2a4a9e12",
+    "src/navlab_mujoco/pointmass_data.py": "6dad1adbc1062a84a14c431aff2ef62399f6ab516804fa94c7b813c924825f6d",
+    "src/navlab_mujoco/pointmass_evaluate.py": "ecf660e1309cd12d79315ce60862c38d86d7688b344aba47dc8d84099749bb51",
+    "assets/mujoco/reacher2d.xml": "292aab955405b219727e07ef345b34b29ceba8b7be62e32e401e435ae6ba9441",
+    "assets/mujoco/pointmass_obstacle.xml": "96f4d93001d6b857e834b0d5ea416c2a05f3ca349f4406fcb66bc82d94e0b375"
+  },
+  "archived_inputs": [
+    {
+      "results_directory": "e14_reacher_controls_10seed_20261123",
+      "config_sha256": "e4b1ffe05ebd4972ad2039c532f214136343915e6dcb4ac9ba2f49367acf177d",
+      "episodes_sha256": "bbce7ab3964e34960da6d3f7ae37faf790c8a8d703949a66c16ad7607e56646b"
+    },
+    {
+      "results_directory": "e16_reacher_closed_loop_epochs_dev_20261124",
+      "config_sha256": "8b9311ca090f82cf8645c3aaa62b87f0c22c83c72e9dafec6f34e98d73bc946b",
+      "episodes_sha256": "33d28bcc7b569f221828c38258dcf305ba4f8246b51c018c7e991703587c80fc"
+    },
+    {
+      "results_directory": "e17_reacher_epochs240_dev_20261124",
+      "config_sha256": "132db2dc063a6c82efd8001f0c0cef54dc4838a7262d739a0e18d4f90cd69ff5",
+      "episodes_sha256": "9f137ce15cd7a040769d17a85f308e8b9d027b658a873622954380c5396d770e"
+    },
+    {
+      "results_directory": "e18_reacher_frozen_confirm_5seed_20261124",
+      "config_sha256": "acaa9a7f6c79c5907cb5a9996ec3cee076ce580633d39f1efd1117490b7d9406",
+      "episodes_sha256": "81d3dc9274900b72e3cee86cd1036026b8a690d165ffe60b0548ab71fb898a7e"
+    },
+    {
+      "results_directory": "e12_nav_uncertainty_10seed_20261107",
+      "config_sha256": "22a173bf0eb7f1973516f51044953f64897706f45ceeb6f440ebc499926ea70b",
+      "episodes_sha256": "7bbfbb08b135ce4439737885ea7b1c66b4f49170400015509f1581a3092c8de8"
+    },
+    {
+      "results_directory": "e6_coverage_ablation_5seed",
+      "config_sha256": "28cc5443fd284493626f2dd665dc084de28fc09f5cbca50b126856d96e9c998e",
+      "episodes_sha256": "567028194a27c468b2f8945fe3e60a0c4ef1ade88b9c3d88de8f4e2ab1445af1"
+    },
+    {
+      "results_directory": "e12_pointmass_uncertainty_10seed_20261107",
+      "config_sha256": "98eecf5fe4226d5ea6bc187c89392f3880cd390550f81417360d4240e0bb64d1",
+      "episodes_sha256": "997d569b1b89abe08d0ed24525880e461e55f81535b0e8a4969e84f375fce0f8"
+    },
+    {
+      "results_directory": "e11_mujoco_pointmass_obstacle_5seed_20261106",
+      "config_sha256": "f4a48d58b705768613f752577bb3f93f5165c45baeaa592219080c7f84de386b",
+      "episodes_sha256": "cba566502dae2253131e710801af28106900d704de61e168dd30339c27918659"
+    }
+  ],
+  "runtime": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "mujoco": "3.13.0"
+  },
+  "n_episodes": 450,
+  "finished_utc": "2026-12-04T15:48:28.887316+00:00",
+  "output_sha256": {
+    "expert_episodes.csv": "275d96336940fdb1d9c884ea693c012507010a2df33ea11b0dd18cbd9c09e933",
+    "expert_summary.csv": "f5e215a266a316259e5bde2ddf4b80435060d2065e83cbb40a14c4fbd2aa0ef0",
+    "expert_summary.json": "4b9d949e72c2017375d2c4b41808fc2d2cf7dd5bdf41f03ce26e577f1e51569f"
+  }
+}

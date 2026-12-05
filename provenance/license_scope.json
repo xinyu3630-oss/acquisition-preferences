@@ -898,12 +898,268 @@
       "license": "CC-BY-4.0"
     },
     {
+      "path": "provenance/v1.1.0_copied_files.json",
+      "license": "CC-BY-4.0"
+    },
+    {
       "path": "requirements-analysis.txt",
       "license": "MIT"
     },
     {
       "path": "run_checks.py",
       "license": "MIT"
+    },
+    {
+      "path": "supplementary/README.md",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "supplementary/S1_File.docx",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "supplementary/S2/E14A_paired_analysis.csv",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "supplementary/S2/E14A_paired_seed_differences.csv",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "supplementary/S2/E14A_summary.csv",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "supplementary/S2/E14_60_SC_RF_paired_matrices.npz",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "supplementary/S2/E16_paired_effects.csv",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "supplementary/S2/E16_paired_seed_differences.csv",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "supplementary/S2/E16_summary.csv",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "supplementary/S2/E17_loss_checkpoint_summary.csv",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "supplementary/S2/E17_loss_checkpoints_per_seed.csv",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "supplementary/S2/E17_paired_effects.csv",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "supplementary/S2/E17_paired_seed_differences.csv",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "supplementary/S2/E17_summary.csv",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "supplementary/S2/E18_120_SC_RF_paired_matrices.npz",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "supplementary/S2/E18_240_SC_RF_paired_matrices.npz",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "supplementary/S2/E18_paired_effects.csv",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "supplementary/S2/E18_paired_seed_differences.csv",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "supplementary/S2/E18_summary.csv",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "supplementary/S2/PointMass_baseline_paired_analysis.csv",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "supplementary/S2/PointMass_baseline_summary.csv",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "supplementary/S2/PointMass_filter_paired_analysis.csv",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "supplementary/S2/PointMass_filter_summary.csv",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "supplementary/S2/PointNav_ablation_paired_analysis.csv",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "supplementary/S2/PointNav_ablation_summary.csv",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "supplementary/S2/PointNav_baseline_paired_analysis.csv",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "supplementary/S2/PointNav_baseline_summary.csv",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "supplementary/S2/README.txt",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "supplementary/S2/SC_RF_seed_success_differences.csv",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "supplementary/S2/archived_file_mapping.json",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "supplementary/S2/budget_analysis_spec.json",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "supplementary/S2/budget_effect_changes.csv",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "supplementary/S2/development_summary_deduplicated.csv",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "supplementary/S2/episode_recomputed_summary.csv",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "supplementary/S2/expert_evaluation/README.txt",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "supplementary/S2/expert_evaluation/code/README.txt",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "supplementary/S2/expert_evaluation/code/evaluate_expert_baselines.py",
+      "license": "MIT"
+    },
+    {
+      "path": "supplementary/S2/expert_evaluation/code/protocol.json",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "supplementary/S2/expert_evaluation/code/run_evaluation.sh",
+      "license": "MIT"
+    },
+    {
+      "path": "supplementary/S2/expert_evaluation/results/expert_episodes.csv",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "supplementary/S2/expert_evaluation/results/expert_summary.csv",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "supplementary/S2/expert_evaluation/results/expert_summary.json",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "supplementary/S2/expert_evaluation/results/manifest.json",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "supplementary/S2/expert_evaluation/results/protocol.json",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "supplementary/S2/expert_evaluation/verification/record_checks.json",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "supplementary/S2/input_sha256.json",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "supplementary/S2/manifest_sha256.json",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "supplementary/S2/reproduce_budget_analysis.py",
+      "license": "MIT"
+    },
+    {
+      "path": "supplementary/S2/verification/archived_analysis_checks.json",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "supplementary/S2/verification/revision_analysis_checks.json",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "supplementary/S2_File.zip",
+      "license": "Mixed: MIT for code; CC-BY-4.0 for data and documentation; see supplementary/S2/ entries"
+    },
+    {
+      "path": "supplementary/figure_captions.txt",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "supplementary/figures/Fig1.pdf",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "supplementary/figures/Fig1.png",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "supplementary/figures/Fig1.tif",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "supplementary/figures/Fig1_source_values.csv",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "supplementary/figures/Fig2.png",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "supplementary/figures/Fig3.png",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "supplementary/figures/Fig4.pdf",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "supplementary/figures/Fig4.png",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "supplementary/figures/Fig4.tif",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "supplementary/figures/Fig4_source_values.csv",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "supplementary/figures/Fig5.png",
+      "license": "CC-BY-4.0"
     },
     {
       "path": "verification/binary_metadata_checks.json",
@@ -977,5 +1233,6 @@
       "path": "开始阅读.md",
       "license": "CC-BY-4.0"
     }
-  ]
+  ],
+  "updated_on": "2026-12-05"
 }

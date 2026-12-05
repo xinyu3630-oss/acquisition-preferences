@@ -1,0 +1,1114 @@
+[
+  {
+    "check": "E14/60/1000/random unique pairing",
+    "passed": true
+  },
+  {
+    "check": "E14/60/1000/random/success complete grid",
+    "passed": true
+  },
+  {
+    "check": "E14/60/1000/random/final_distance complete grid",
+    "passed": true
+  },
+  {
+    "check": "E14/60/1000/coverage unique pairing",
+    "passed": true
+  },
+  {
+    "check": "E14/60/1000/coverage/success complete grid",
+    "passed": true
+  },
+  {
+    "check": "E14/60/1000/coverage/final_distance complete grid",
+    "passed": true
+  },
+  {
+    "check": "E14/60/1000/coverage_speed_cap unique pairing",
+    "passed": true
+  },
+  {
+    "check": "E14/60/1000/coverage_speed_cap/success complete grid",
+    "passed": true
+  },
+  {
+    "check": "E14/60/1000/coverage_speed_cap/final_distance complete grid",
+    "passed": true
+  },
+  {
+    "check": "E14/60/1000/coverage_random_filter unique pairing",
+    "passed": true
+  },
+  {
+    "check": "E14/60/1000/coverage_random_filter/success complete grid",
+    "passed": true
+  },
+  {
+    "check": "E14/60/1000/coverage_random_filter/final_distance complete grid",
+    "passed": true
+  },
+  {
+    "check": "E14/60/1000/uncertainty unique pairing",
+    "passed": true
+  },
+  {
+    "check": "E14/60/1000/uncertainty/success complete grid",
+    "passed": true
+  },
+  {
+    "check": "E14/60/1000/uncertainty/final_distance complete grid",
+    "passed": true
+  },
+  {
+    "check": "E14/60/1000/density_uncertainty unique pairing",
+    "passed": true
+  },
+  {
+    "check": "E14/60/1000/density_uncertainty/success complete grid",
+    "passed": true
+  },
+  {
+    "check": "E14/60/1000/density_uncertainty/final_distance complete grid",
+    "passed": true
+  },
+  {
+    "check": "E14/60/2000/random unique pairing",
+    "passed": true
+  },
+  {
+    "check": "E14/60/2000/random/success complete grid",
+    "passed": true
+  },
+  {
+    "check": "E14/60/2000/random/final_distance complete grid",
+    "passed": true
+  },
+  {
+    "check": "E14/60/2000/coverage unique pairing",
+    "passed": true
+  },
+  {
+    "check": "E14/60/2000/coverage/success complete grid",
+    "passed": true
+  },
+  {
+    "check": "E14/60/2000/coverage/final_distance complete grid",
+    "passed": true
+  },
+  {
+    "check": "E14/60/2000/coverage_speed_cap unique pairing",
+    "passed": true
+  },
+  {
+    "check": "E14/60/2000/coverage_speed_cap/success complete grid",
+    "passed": true
+  },
+  {
+    "check": "E14/60/2000/coverage_speed_cap/final_distance complete grid",
+    "passed": true
+  },
+  {
+    "check": "E14/60/2000/coverage_random_filter unique pairing",
+    "passed": true
+  },
+  {
+    "check": "E14/60/2000/coverage_random_filter/success complete grid",
+    "passed": true
+  },
+  {
+    "check": "E14/60/2000/coverage_random_filter/final_distance complete grid",
+    "passed": true
+  },
+  {
+    "check": "E14/60/2000/uncertainty unique pairing",
+    "passed": true
+  },
+  {
+    "check": "E14/60/2000/uncertainty/success complete grid",
+    "passed": true
+  },
+  {
+    "check": "E14/60/2000/uncertainty/final_distance complete grid",
+    "passed": true
+  },
+  {
+    "check": "E14/60/2000/density_uncertainty unique pairing",
+    "passed": true
+  },
+  {
+    "check": "E14/60/2000/density_uncertainty/success complete grid",
+    "passed": true
+  },
+  {
+    "check": "E14/60/2000/density_uncertainty/final_distance complete grid",
+    "passed": true
+  },
+  {
+    "check": "E14/60/3000/random unique pairing",
+    "passed": true
+  },
+  {
+    "check": "E14/60/3000/random/success complete grid",
+    "passed": true
+  },
+  {
+    "check": "E14/60/3000/random/final_distance complete grid",
+    "passed": true
+  },
+  {
+    "check": "E14/60/3000/coverage unique pairing",
+    "passed": true
+  },
+  {
+    "check": "E14/60/3000/coverage/success complete grid",
+    "passed": true
+  },
+  {
+    "check": "E14/60/3000/coverage/final_distance complete grid",
+    "passed": true
+  },
+  {
+    "check": "E14/60/3000/coverage_speed_cap unique pairing",
+    "passed": true
+  },
+  {
+    "check": "E14/60/3000/coverage_speed_cap/success complete grid",
+    "passed": true
+  },
+  {
+    "check": "E14/60/3000/coverage_speed_cap/final_distance complete grid",
+    "passed": true
+  },
+  {
+    "check": "E14/60/3000/coverage_random_filter unique pairing",
+    "passed": true
+  },
+  {
+    "check": "E14/60/3000/coverage_random_filter/success complete grid",
+    "passed": true
+  },
+  {
+    "check": "E14/60/3000/coverage_random_filter/final_distance complete grid",
+    "passed": true
+  },
+  {
+    "check": "E14/60/3000/uncertainty unique pairing",
+    "passed": true
+  },
+  {
+    "check": "E14/60/3000/uncertainty/success complete grid",
+    "passed": true
+  },
+  {
+    "check": "E14/60/3000/uncertainty/final_distance complete grid",
+    "passed": true
+  },
+  {
+    "check": "E14/60/3000/density_uncertainty unique pairing",
+    "passed": true
+  },
+  {
+    "check": "E14/60/3000/density_uncertainty/success complete grid",
+    "passed": true
+  },
+  {
+    "check": "E14/60/3000/density_uncertainty/final_distance complete grid",
+    "passed": true
+  },
+  {
+    "check": "bootstrap weights equal explicit paired resampling",
+    "passed": true
+  },
+  {
+    "check": "bootstrap weights equal explicit paired resampling",
+    "passed": true
+  },
+  {
+    "check": "E18/120/1000/random unique pairing",
+    "passed": true
+  },
+  {
+    "check": "E18/120/1000/random/success complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/120/1000/random/final_distance complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/120/1000/coverage unique pairing",
+    "passed": true
+  },
+  {
+    "check": "E18/120/1000/coverage/success complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/120/1000/coverage/final_distance complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/120/1000/coverage_speed_cap unique pairing",
+    "passed": true
+  },
+  {
+    "check": "E18/120/1000/coverage_speed_cap/success complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/120/1000/coverage_speed_cap/final_distance complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/120/1000/coverage_random_filter unique pairing",
+    "passed": true
+  },
+  {
+    "check": "E18/120/1000/coverage_random_filter/success complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/120/1000/coverage_random_filter/final_distance complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/120/1000/uncertainty unique pairing",
+    "passed": true
+  },
+  {
+    "check": "E18/120/1000/uncertainty/success complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/120/1000/uncertainty/final_distance complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/120/1000/density_uncertainty unique pairing",
+    "passed": true
+  },
+  {
+    "check": "E18/120/1000/density_uncertainty/success complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/120/1000/density_uncertainty/final_distance complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/120/2000/random unique pairing",
+    "passed": true
+  },
+  {
+    "check": "E18/120/2000/random/success complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/120/2000/random/final_distance complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/120/2000/coverage unique pairing",
+    "passed": true
+  },
+  {
+    "check": "E18/120/2000/coverage/success complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/120/2000/coverage/final_distance complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/120/2000/coverage_speed_cap unique pairing",
+    "passed": true
+  },
+  {
+    "check": "E18/120/2000/coverage_speed_cap/success complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/120/2000/coverage_speed_cap/final_distance complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/120/2000/coverage_random_filter unique pairing",
+    "passed": true
+  },
+  {
+    "check": "E18/120/2000/coverage_random_filter/success complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/120/2000/coverage_random_filter/final_distance complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/120/2000/uncertainty unique pairing",
+    "passed": true
+  },
+  {
+    "check": "E18/120/2000/uncertainty/success complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/120/2000/uncertainty/final_distance complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/120/2000/density_uncertainty unique pairing",
+    "passed": true
+  },
+  {
+    "check": "E18/120/2000/density_uncertainty/success complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/120/2000/density_uncertainty/final_distance complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/120/3000/random unique pairing",
+    "passed": true
+  },
+  {
+    "check": "E18/120/3000/random/success complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/120/3000/random/final_distance complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/120/3000/coverage unique pairing",
+    "passed": true
+  },
+  {
+    "check": "E18/120/3000/coverage/success complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/120/3000/coverage/final_distance complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/120/3000/coverage_speed_cap unique pairing",
+    "passed": true
+  },
+  {
+    "check": "E18/120/3000/coverage_speed_cap/success complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/120/3000/coverage_speed_cap/final_distance complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/120/3000/coverage_random_filter unique pairing",
+    "passed": true
+  },
+  {
+    "check": "E18/120/3000/coverage_random_filter/success complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/120/3000/coverage_random_filter/final_distance complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/120/3000/uncertainty unique pairing",
+    "passed": true
+  },
+  {
+    "check": "E18/120/3000/uncertainty/success complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/120/3000/uncertainty/final_distance complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/120/3000/density_uncertainty unique pairing",
+    "passed": true
+  },
+  {
+    "check": "E18/120/3000/density_uncertainty/success complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/120/3000/density_uncertainty/final_distance complete grid",
+    "passed": true
+  },
+  {
+    "check": "bootstrap weights equal explicit paired resampling",
+    "passed": true
+  },
+  {
+    "check": "bootstrap weights equal explicit paired resampling",
+    "passed": true
+  },
+  {
+    "check": "E18/240/1000/random unique pairing",
+    "passed": true
+  },
+  {
+    "check": "E18/240/1000/random/success complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/240/1000/random/final_distance complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/240/1000/coverage unique pairing",
+    "passed": true
+  },
+  {
+    "check": "E18/240/1000/coverage/success complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/240/1000/coverage/final_distance complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/240/1000/coverage_speed_cap unique pairing",
+    "passed": true
+  },
+  {
+    "check": "E18/240/1000/coverage_speed_cap/success complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/240/1000/coverage_speed_cap/final_distance complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/240/1000/coverage_random_filter unique pairing",
+    "passed": true
+  },
+  {
+    "check": "E18/240/1000/coverage_random_filter/success complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/240/1000/coverage_random_filter/final_distance complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/240/1000/uncertainty unique pairing",
+    "passed": true
+  },
+  {
+    "check": "E18/240/1000/uncertainty/success complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/240/1000/uncertainty/final_distance complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/240/1000/density_uncertainty unique pairing",
+    "passed": true
+  },
+  {
+    "check": "E18/240/1000/density_uncertainty/success complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/240/1000/density_uncertainty/final_distance complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/240/2000/random unique pairing",
+    "passed": true
+  },
+  {
+    "check": "E18/240/2000/random/success complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/240/2000/random/final_distance complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/240/2000/coverage unique pairing",
+    "passed": true
+  },
+  {
+    "check": "E18/240/2000/coverage/success complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/240/2000/coverage/final_distance complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/240/2000/coverage_speed_cap unique pairing",
+    "passed": true
+  },
+  {
+    "check": "E18/240/2000/coverage_speed_cap/success complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/240/2000/coverage_speed_cap/final_distance complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/240/2000/coverage_random_filter unique pairing",
+    "passed": true
+  },
+  {
+    "check": "E18/240/2000/coverage_random_filter/success complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/240/2000/coverage_random_filter/final_distance complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/240/2000/uncertainty unique pairing",
+    "passed": true
+  },
+  {
+    "check": "E18/240/2000/uncertainty/success complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/240/2000/uncertainty/final_distance complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/240/2000/density_uncertainty unique pairing",
+    "passed": true
+  },
+  {
+    "check": "E18/240/2000/density_uncertainty/success complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/240/2000/density_uncertainty/final_distance complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/240/3000/random unique pairing",
+    "passed": true
+  },
+  {
+    "check": "E18/240/3000/random/success complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/240/3000/random/final_distance complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/240/3000/coverage unique pairing",
+    "passed": true
+  },
+  {
+    "check": "E18/240/3000/coverage/success complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/240/3000/coverage/final_distance complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/240/3000/coverage_speed_cap unique pairing",
+    "passed": true
+  },
+  {
+    "check": "E18/240/3000/coverage_speed_cap/success complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/240/3000/coverage_speed_cap/final_distance complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/240/3000/coverage_random_filter unique pairing",
+    "passed": true
+  },
+  {
+    "check": "E18/240/3000/coverage_random_filter/success complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/240/3000/coverage_random_filter/final_distance complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/240/3000/uncertainty unique pairing",
+    "passed": true
+  },
+  {
+    "check": "E18/240/3000/uncertainty/success complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/240/3000/uncertainty/final_distance complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/240/3000/density_uncertainty unique pairing",
+    "passed": true
+  },
+  {
+    "check": "E18/240/3000/density_uncertainty/success complete grid",
+    "passed": true
+  },
+  {
+    "check": "E18/240/3000/density_uncertainty/final_distance complete grid",
+    "passed": true
+  },
+  {
+    "check": "bootstrap weights equal explicit paired resampling",
+    "passed": true
+  },
+  {
+    "check": "bootstrap weights equal explicit paired resampling",
+    "passed": true
+  },
+  {
+    "check": "all six methods x three seeds x two checkpoints",
+    "passed": true
+  },
+  {
+    "check": "120 epoch development summaries identical and counted once",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  },
+  {
+    "check": "episode summary matches archived mean and sample SD",
+    "passed": true
+  }
+]

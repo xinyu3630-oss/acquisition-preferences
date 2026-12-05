@@ -2,8 +2,7 @@ cff-version: 1.2.0
 message: "If you use these code or data, please cite this release."
 type: software
 title: "Acquisition preferences and training duration in budgeted active imitation learning: code and data"
-version: 1.0.0
-doi: 10.5281/zenodo.24775089
+version: 1.1.0
 authors:
   - family-names: Wang
     given-names: Xinyu
@@ -12,8 +11,8 @@ authors:
     given-names: Dong
     affiliation: South China University of Technology
 repository-code: "https://github.com/xinyu3630-oss/acquisition-preferences"
-url: "https://github.com/xinyu3630-oss/acquisition-preferences/releases/tag/v1.0.0"
-license-url: "https://github.com/xinyu3630-oss/acquisition-preferences/blob/v1.0.0/LICENSE"
+url: "https://github.com/xinyu3630-oss/acquisition-preferences/releases/tag/v1.1.0"
+license-url: "https://github.com/xinyu3630-oss/acquisition-preferences/blob/v1.1.0/LICENSE"
 abstract: >-
   Code, experimental records, analysis scripts and figures supporting the study
   of acquisition preferences and training duration in budgeted active imitation

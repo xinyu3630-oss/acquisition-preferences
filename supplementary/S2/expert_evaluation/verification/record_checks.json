@@ -1,0 +1,61 @@
+{
+  "run_directory": "/home/nono/.codex/.chatgpt-projects/g-p-6aeaec442a9081918c26919b6d62df70/outputs/expert_baseline_code_20261204/results/full_evaluation_20261204T154826_595387Z",
+  "status": "passed",
+  "n_verified_episodes": 450,
+  "checks": [
+    "completion status and full-evaluation mode",
+    "script, protocol, source, archived-input and output SHA256",
+    "exact scene membership; no duplicates or missing scenes",
+    "terminal flags, step limits and finite distances",
+    "successful terminal distances inside the original radius",
+    "independently recalculated CSV and JSON summaries using integer step totals"
+  ],
+  "datasets": [
+    {
+      "dataset": "reacher_e14",
+      "n_scenes": 100,
+      "n_success": 100,
+      "success_percent": "100",
+      "total_episode_steps": 1952,
+      "mean_episode_steps": "19.52",
+      "all_checks_passed": true
+    },
+    {
+      "dataset": "reacher_e16_e17",
+      "n_scenes": 100,
+      "n_success": 100,
+      "success_percent": "100",
+      "total_episode_steps": 2065,
+      "mean_episode_steps": "20.65",
+      "all_checks_passed": true
+    },
+    {
+      "dataset": "reacher_e18",
+      "n_scenes": 100,
+      "n_success": 100,
+      "success_percent": "100",
+      "total_episode_steps": 2120,
+      "mean_episode_steps": "21.2",
+      "all_checks_passed": true
+    },
+    {
+      "dataset": "pointnav",
+      "n_scenes": 50,
+      "n_success": 50,
+      "success_percent": "100",
+      "total_episode_steps": 3170,
+      "mean_episode_steps": "63.4",
+      "all_checks_passed": true
+    },
+    {
+      "dataset": "pointmass",
+      "n_scenes": 100,
+      "n_success": 100,
+      "success_percent": "100",
+      "total_episode_steps": 3106,
+      "mean_episode_steps": "31.06",
+      "all_checks_passed": true
+    }
+  ],
+  "scope": "Validation of saved records, not an independent rerun or inferential statistical analysis."
+}

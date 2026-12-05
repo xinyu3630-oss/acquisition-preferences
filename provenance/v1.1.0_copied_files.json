@@ -1,0 +1,58 @@
+{
+  "copied_on": "2026-12-05",
+  "files": {
+    "supplementary/S1_File.docx": {
+      "source": "plos_submission_20261204/S1_File_完整结果与统计说明.docx",
+      "sha256": "03a5f70b69c5e68b014d2ccea71d64d871400809422cbc7712d032695a4d6d9a"
+    },
+    "supplementary/S2_File.zip": {
+      "source": "plos_submission_20261204/S2_File_数值记录与复现分析.zip",
+      "sha256": "bd521fc627c8903ac22095df76ec82c9f9e0a4ff80f7d7358ba05e506b70ecd2"
+    },
+    "supplementary/figures/Fig1.pdf": {
+      "source": "plos_submission_20261204/figures/Fig1.pdf",
+      "sha256": "94a4af23351cca04c457aea94ec37f779bc93fd891aec0ae35ab3029c4465dfe"
+    },
+    "supplementary/figures/Fig1.png": {
+      "source": "plos_submission_20261204/figures/Fig1.png",
+      "sha256": "c4228deb3c2afbae42826b878700810611faeda1ddeb044a2e9540f374470060"
+    },
+    "supplementary/figures/Fig1.tif": {
+      "source": "plos_submission_20261204/figures/Fig1.tif",
+      "sha256": "f22c62d07b56b8f2175a8245f6d8d326507df9fe1e218a66865ae8e7b65cd400"
+    },
+    "supplementary/figures/Fig1_source_values.csv": {
+      "source": "plos_submission_20261204/figures/Fig1_source_values.csv",
+      "sha256": "161fd7ab8353e848d4a867eb2ac2054b35628b01b0c33c2b7f2a8795c32fe514"
+    },
+    "supplementary/figures/Fig2.png": {
+      "source": "plos_submission_20261204/figures/Fig2.png",
+      "sha256": "0c387531c65cc17b58556c654db7f5efd74d8563e33aa8de6a51bfee8f8dee24"
+    },
+    "supplementary/figures/Fig3.png": {
+      "source": "plos_submission_20261204/figures/Fig3.png",
+      "sha256": "9e2a46ec700943b28017cef0ef07226adbd0496f94f9ee404f5fa54a134d2acc"
+    },
+    "supplementary/figures/Fig4.pdf": {
+      "source": "plos_submission_20261204/figures/Fig4.pdf",
+      "sha256": "75821e2a9be426a1852b469c4a7e2a7a89ede38629c752ab03b47956519502a6"
+    },
+    "supplementary/figures/Fig4.png": {
+      "source": "plos_submission_20261204/figures/Fig4.png",
+      "sha256": "77cc86b6ed8fd7afc94bdb04dec46c5e231422dad631291fbf6d3bc7bbda96cd"
+    },
+    "supplementary/figures/Fig4.tif": {
+      "source": "plos_submission_20261204/figures/Fig4.tif",
+      "sha256": "e9797933b05ddcbed415399950c4ad94a34a50e20f5027958b022b2a015fc366"
+    },
+    "supplementary/figures/Fig4_source_values.csv": {
+      "source": "plos_submission_20261204/figures/Fig4_source_values.csv",
+      "sha256": "2a7642ba7c21482f8c365b5723c2ca1f2efbd3f37016f8afb622daa55f735518"
+    },
+    "supplementary/figures/Fig5.png": {
+      "source": "plos_submission_20261204/figures/Fig5.png",
+      "sha256": "a88c41847c2be1342366cf149d0b440f0904b7b160e976878ca1a317f84130c4"
+    }
+  },
+  "note": "Source labels refer to the authors local submission snapshot; copied file bytes are unchanged."
+}

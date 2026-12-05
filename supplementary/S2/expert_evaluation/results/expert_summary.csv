@@ -1,0 +1,6 @@
+dataset,task,mode,n_scenes,n_success,success_rate,success_percent,mean_episode_steps,n_timeout,n_collision,scene_seed_start,scene_seed_end
+reacher_e14,reacher,full_evaluation,100,100,1.0,100.0,19.52,0,,900000,900099
+reacher_e16_e17,reacher,full_evaluation,100,100,1.0,100.0,20.65,0,,1600000000,1600000099
+reacher_e18,reacher,full_evaluation,100,100,1.0,100.0,21.2,0,,1800000000,1800000099
+pointnav,pointnav,full_evaluation,50,50,1.0,100.0,63.4,0,0,20000,20049
+pointmass,pointmass,full_evaluation,100,100,1.0,100.0,31.06,0,0,80000,80099

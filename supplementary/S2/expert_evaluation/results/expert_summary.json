@@ -1,0 +1,72 @@
+[
+  {
+    "dataset": "reacher_e14",
+    "task": "reacher",
+    "mode": "full_evaluation",
+    "n_scenes": 100,
+    "n_success": 100,
+    "success_rate": 1.0,
+    "success_percent": 100.0,
+    "mean_episode_steps": 19.52,
+    "n_timeout": 0,
+    "n_collision": null,
+    "scene_seed_start": 900000,
+    "scene_seed_end": 900099
+  },
+  {
+    "dataset": "reacher_e16_e17",
+    "task": "reacher",
+    "mode": "full_evaluation",
+    "n_scenes": 100,
+    "n_success": 100,
+    "success_rate": 1.0,
+    "success_percent": 100.0,
+    "mean_episode_steps": 20.65,
+    "n_timeout": 0,
+    "n_collision": null,
+    "scene_seed_start": 1600000000,
+    "scene_seed_end": 1600000099
+  },
+  {
+    "dataset": "reacher_e18",
+    "task": "reacher",
+    "mode": "full_evaluation",
+    "n_scenes": 100,
+    "n_success": 100,
+    "success_rate": 1.0,
+    "success_percent": 100.0,
+    "mean_episode_steps": 21.2,
+    "n_timeout": 0,
+    "n_collision": null,
+    "scene_seed_start": 1800000000,
+    "scene_seed_end": 1800000099
+  },
+  {
+    "dataset": "pointnav",
+    "task": "pointnav",
+    "mode": "full_evaluation",
+    "n_scenes": 50,
+    "n_success": 50,
+    "success_rate": 1.0,
+    "success_percent": 100.0,
+    "mean_episode_steps": 63.4,
+    "n_timeout": 0,
+    "n_collision": 0,
+    "scene_seed_start": 20000,
+    "scene_seed_end": 20049
+  },
+  {
+    "dataset": "pointmass",
+    "task": "pointmass",
+    "mode": "full_evaluation",
+    "n_scenes": 100,
+    "n_success": 100,
+    "success_rate": 1.0,
+    "success_percent": 100.0,
+    "mean_episode_steps": 31.06,
+    "n_timeout": 0,
+    "n_collision": 0,
+    "scene_seed_start": 80000,
+    "scene_seed_end": 80099
+  }
+]

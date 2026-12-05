@@ -13,6 +13,7 @@ This public release collects the experimental records, method code, analysis scr
 | `analysis/` | New portable entry points for saved-record verification and figure generation. |
 | `provenance/` | Original and public-file checksums, transformation records, table references, relative source mappings and CSV schemas. |
 | `docs/` | Result map, data interpretation and adaptation notes. |
+| `supplementary/` | Revised S1/S2, 450 expert episodes and evaluation code, revision analyses, and the current five-figure sequence. |
 
 ## Reproduce the saved-record checks
 
@@ -63,12 +64,16 @@ The exact file assignment is in `provenance/license_scope.json`. Both licenses a
 
 When sharing CC BY material, credit Xinyu Wang, link to the license, provide the source location and indicate modifications as required by the license. For code reuse, retain the copyright and MIT license notices. Please also cite the associated publication when available; this academic request does not add a license restriction. No publication DOI is assigned in this package.
 
+## v1.1.0 additions
+
+The revised supporting files and current five-figure sequence are in [supplementary/](supplementary/README.md). S2 includes the new post hoc budget analyses and the fixed-scene expert evaluation: 450 episodes across five sets, evaluated once per scene with no training or tuning. All five sets had 100% observed expert success. These descriptive reference measurements do not alter the original learned-policy estimates, confidence intervals or inference boundaries. The original default run_checks.py continues to validate the v1.0.0 analyses; supplementary/README.md gives the additional entry points.
+
 ## Release status
 
-Fixed version: [v1.0.0](https://github.com/xinyu3630-oss/acquisition-preferences/releases/tag/v1.0.0). Citation metadata are in `CITATION.cff`; Zenodo metadata are in `.zenodo.json`. The Zenodo license category summarizes the separate licenses described above.
+Current release: [v1.1.0](https://github.com/xinyu3630-oss/acquisition-preferences/releases/tag/v1.1.0). Citation metadata are in `CITATION.cff`; Zenodo metadata are in `.zenodo.json`. The Zenodo license category summarizes the separate licenses described above.
 
 Repository: [https://github.com/xinyu3630-oss/acquisition-preferences](https://github.com/xinyu3630-oss/acquisition-preferences).
 
-Code is licensed under MIT; data, figures and narrative documentation under CC BY 4.0, as specified above. The fixed v1.0.0 archive is available at [doi:10.5281/zenodo.24775089](https://doi.org/10.5281/zenodo.24775089). Cite this version-specific DOI for the released materials. The documented missing-array/model boundaries still apply. Submission declarations remain separate.
+Code is licensed under MIT; data, figures and narrative documentation under CC BY 4.0, as specified above. The fixed v1.0.0 archive is available at [doi:10.5281/zenodo.24775089](https://doi.org/10.5281/zenodo.24775089). This DOI identifies v1.0.0 only; the new supplementary files are distributed with v1.1.0. The documented missing-array/model boundaries still apply. Submission declarations remain separate.
 
 Codex assisted with packaging, analysis entry points and documentation. Numerical outputs retain their source provenance and validation records. The manuscript's author-confirmed AI assistance statement remains separate.

@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "scope": "Five fixed evaluation sets, unchanged scripted experts; post hoc descriptive reference measurement; no training or tuning.",
+  "runtime": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "mujoco": "3.13.0"
+  },
+  "source_sha256": {
+    "src/navlab/env.py": "5cfd3fc55e568767a4ace79b0e712683ac723704f5c3271b9ed28125790c36fc",
+    "src/navlab/planner.py": "ae4302701f9adc3b771891c000e88feef83288c4f301cd2df5308975bd683c37",
+    "src/navlab/data.py": "fa0c6d119ef4d668571436cc0f565e0389a35f9258ecdd9a32e457aeaa12ef22",
+    "src/navlab/evaluate.py": "ce5640e474d32aefaf769de323a99915493296adc7c0f6ea98ea918ecd5185a5",
+    "src/navlab_mujoco/env.py": "85e6505a80ce54d6cd6f02c7725940697b375b1997e2fe6c87ad6e1d831b9e83",
+    "src/navlab_mujoco/expert.py": "b5f3d79ae7b23355f162fc19cb4bc795c20be20bee99d7ebc845ff3c4a08666e",
+    "src/navlab_mujoco/data.py": "dc16c75441c5a53dd4988fbce3083c392ec338924c7ae4197bd297e378b16669",
+    "src/navlab_mujoco/evaluate.py": "35a32b390da1ab681cc41b2f7c68f2dc986de5e47b315f4dfceee0383acb3e94",
+    "src/navlab_mujoco/pointmass_env.py": "d3ae1a8ef01004b1e4bc5390bbe54213f0f21cf6a42732e083beb018b79dbead",
+    "src/navlab_mujoco/pointmass_expert.py": "ca4f142fba17038ed2e5bb017fddc0768b1dd57fd1203c7beced31da2a4a9e12",
+    "src/navlab_mujoco/pointmass_data.py": "6dad1adbc1062a84a14c431aff2ef62399f6ab516804fa94c7b813c924825f6d",
+    "src/navlab_mujoco/pointmass_evaluate.py": "ecf660e1309cd12d79315ce60862c38d86d7688b344aba47dc8d84099749bb51",
+    "assets/mujoco/reacher2d.xml": "292aab955405b219727e07ef345b34b29ceba8b7be62e32e401e435ae6ba9441",
+    "assets/mujoco/pointmass_obstacle.xml": "96f4d93001d6b857e834b0d5ea416c2a05f3ca349f4406fcb66bc82d94e0b375"
+  },
+  "datasets": [
+    {
+      "id": "reacher_e14",
+      "task": "reacher",
+      "source_results": [
+        "e14_reacher_controls_10seed_20261123"
+      ],
+      "seed_base": 900000,
+      "n_scenes": 100,
+      "environment_config": {
+        "link1": 0.35,
+        "link2": 0.35,
+        "frame_skip": 5,
+        "max_steps": 150,
+        "success_radius": 0.05,
+        "success_hold_steps": 5,
+        "action_limit": 1.0,
+        "target_radius_min": 0.15,
+        "target_radius_max": 0.62,
+        "initial_velocity_scale": 0.05,
+        "velocity_obs_scale": 5.0
+      }
+    },
+    {
+      "id": "reacher_e16_e17",
+      "task": "reacher",
+      "source_results": [
+        "e16_reacher_closed_loop_epochs_dev_20261124",
+        "e17_reacher_epochs240_dev_20261124"
+      ],
+      "seed_base": 1600000000,
+      "n_scenes": 100,
+      "environment_config": {
+        "link1": 0.35,
+        "link2": 0.35,
+        "frame_skip": 5,
+        "max_steps": 150,
+        "success_radius": 0.05,
+        "success_hold_steps": 5,
+        "action_limit": 1.0,
+        "target_radius_min": 0.15,
+        "target_radius_max": 0.62,
+        "initial_velocity_scale": 0.05,
+        "velocity_obs_scale": 5.0
+      }
+    },
+    {
+      "id": "reacher_e18",
+      "task": "reacher",
+      "source_results": [
+        "e18_reacher_frozen_confirm_5seed_20261124"
+      ],
+      "seed_base": 1800000000,
+      "n_scenes": 100,
+      "environment_config": {
+        "link1": 0.35,
+        "link2": 0.35,
+        "frame_skip": 5,
+        "max_steps": 150,
+        "success_radius": 0.05,
+        "success_hold_steps": 5,
+        "action_limit": 1.0,
+        "target_radius_min": 0.15,
+        "target_radius_max": 0.62,
+        "initial_velocity_scale": 0.05,
+        "velocity_obs_scale": 5.0
+      }
+    },
+    {
+      "id": "pointnav",
+      "task": "pointnav",
+      "source_results": [
+        "e12_nav_uncertainty_10seed_20261107",
+        "e6_coverage_ablation_5seed"
+      ],
+      "seed_base": 20000,
+      "n_scenes": 50,
+      "environment_config": {
+        "world_size": 2.0,
+        "robot_radius": 0.1,
+        "dt": 0.1,
+        "v_max": 1.0,
+        "max_steps": 150,
+        "goal_radius": 0.15,
+        "n_obstacles": 3,
+        "obs_r_min": 0.2,
+        "obs_r_max": 0.32,
+        "lidar_beams": 16,
+        "lidar_range": 1.5,
+        "min_start_goal_dist": 1.6,
+        "sensor_noise": 0.0
+      }
+    },
+    {
+      "id": "pointmass",
+      "task": "pointmass",
+      "source_results": [
+        "e12_pointmass_uncertainty_10seed_20261107",
+        "e11_mujoco_pointmass_obstacle_5seed_20261106"
+      ],
+      "seed_base": 80000,
+      "n_scenes": 100,
+      "environment_config": {
+        "world_size": 2.0,
+        "robot_radius": 0.1,
+        "obstacle_radius": 0.28,
+        "n_obstacles": 3,
+        "frame_skip": 10,
+        "max_steps": 120,
+        "success_radius": 0.15,
+        "success_hold_steps": 3,
+        "action_limit": 1.0,
+        "velocity_obs_scale": 2.0,
+        "lidar_beams": 16,
+        "lidar_range": 1.5,
+        "min_start_goal_dist": 1.6,
+        "initial_velocity_scale": 0.03
+      }
+    }
+  ]
+}

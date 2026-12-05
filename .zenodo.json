@@ -1,6 +1,6 @@
 {
   "title": "Acquisition preferences and training duration in budgeted active imitation learning: code and data",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "upload_type": "software",
   "access_right": "open",
   "creators": [
@@ -13,7 +13,7 @@
       "affiliation": "South China University of Technology"
     }
   ],
-  "description": "<p>Code, experimental records, analysis scripts and figures supporting a study of state-selection preferences, filtering controls and training duration in budgeted active imitation learning. The package includes Reacher experiments and supporting PointNav and PointMass experiments.</p><p>The release supports reanalysis of saved records. Full training and a fresh dependency installation were not performed during packaging. Full candidate/history vectors and E17 acquired arrays/checkpoints were not located. The README, data dictionary, result map and validation reports document the available inputs and the boundaries of reconstruction. Packaging introduces no new efficacy claim.</p><p>Licensing is assigned by file: project-owned code and simulation model source use MIT; research data, figures and narrative documentation use CC BY 4.0. Copyright holder/licensor: Xinyu Wang. The record-level Other (Open) category summarizes these separate open licenses; it does not replace them or offer a choice of license for each file. See LICENSE, LICENSE-CODE, LICENSE-DATA and provenance/license_scope.json in the archive. Third-party notices and dependency terms remain applicable.</p>",
+  "description": "<p>Code, experimental records, analysis scripts and figures supporting a study of state-selection preferences, filtering controls and training duration in budgeted active imitation learning. The package includes Reacher experiments and supporting PointNav and PointMass experiments.</p><p>Version 1.1.0 adds the revised S1 and S2 supporting files, the current five-figure sequence, and a post hoc scripted-expert evaluation on five fixed scene sets (450 episodes). Each scene was evaluated once, without training or expert tuning. The expert results are descriptive; original learned-policy estimates and confidence intervals are unchanged.</p><p>The release supports reanalysis of saved records. Full training and a fresh dependency installation were not performed during packaging. Full candidate/history vectors and E17 acquired arrays/checkpoints were not located. The README, data dictionary, result map and validation reports document the available inputs and the boundaries of reconstruction. Packaging introduces no new efficacy claim.</p><p>Licensing is assigned by file: project-owned code and simulation model source use MIT; research data, figures and narrative documentation use CC BY 4.0. Copyright holder/licensor: Xinyu Wang. The record-level Other (Open) category summarizes these separate open licenses; it does not replace them or offer a choice of license for each file. See LICENSE, LICENSE-CODE, LICENSE-DATA and provenance/license_scope.json in the archive. Third-party notices and dependency terms remain applicable.</p>",
   "license": "other-open",
   "keywords": [
     "active imitation learning",

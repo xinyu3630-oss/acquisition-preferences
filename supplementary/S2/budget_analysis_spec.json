@@ -1,0 +1,14 @@
+{
+  "status": "Post hoc revision analysis; specified before computing new intervals, after prior results were known; not preregistered",
+  "cohorts": [{"study":"E14","epochs":60},{"study":"E18","epochs":120},{"study":"E18","epochs":240}],
+  "metric":"success",
+  "effect":"SpeedCap minus RandomFilter",
+  "budget_contrasts":[[1000,2000],[2000,3000]],
+  "direction":"effect at lower budget minus effect at higher budget",
+  "family_size":6,
+  "resamples":50000,
+  "rng_seed":20261204,
+  "method":"two-way paired percentile bootstrap; shared training-seed and scene weights across methods and budgets; shared weights across E18 durations; cohorts separate",
+  "intervals":{"pointwise":[0.025,0.975],"Bonferroni":[0.004166666666666667,0.9958333333333333]},
+  "scope":"Adjacent budget contrasts only; no new training, no causal attribution of between-cohort differences to epochs; bootstrap coverage remains uncalibrated at available seed counts."
+}
