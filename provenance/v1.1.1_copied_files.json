@@ -1,0 +1,23 @@
+{
+  "copied_on": "2026-12-05",
+  "version": "1.1.1",
+  "previous_version": "1.1.0",
+  "scope": "Reporting and documentation only. Original records, estimates, interval endpoints, analysis code and figures unchanged.",
+  "files": {
+    "supplementary/S1_File.docx": {
+      "sha256": "d16c4e18845831d276cd01e4104adf7391ef385bff65a1965c8565d3864ad88f"
+    },
+    "supplementary/S2_File.zip": {
+      "sha256": "72f004b14516f3a3859f22909e06470644cdad134b560d5a6b49a5509a86cc4e"
+    },
+    "supplementary/S2/README.txt": {
+      "sha256": "88242f65aa36481979a61dc2c0776e98463607946ea7d285f9d36c31e9d6cf6a"
+    },
+    "supplementary/S2/expert_evaluation/README.txt": {
+      "sha256": "2547e7dc20aba275640c4c4aa56ceeaa4b4874fcd840948b31d92b0b6ae5e8c5"
+    },
+    "supplementary/S2/manifest_sha256.json": {
+      "sha256": "a5318da5ffcca081ec34ef263df8180a547a7b8741c9175ee50f12f4bd373035"
+    }
+  }
+}

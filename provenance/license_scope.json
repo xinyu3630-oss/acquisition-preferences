@@ -902,6 +902,10 @@
       "license": "CC-BY-4.0"
     },
     {
+      "path": "provenance/v1.1.1_copied_files.json",
+      "license": "CC-BY-4.0"
+    },
+    {
       "path": "requirements-analysis.txt",
       "license": "MIT"
     },
