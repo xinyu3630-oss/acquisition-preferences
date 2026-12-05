@@ -68,9 +68,13 @@ When sharing CC BY material, credit Xinyu Wang, link to the license, provide the
 
 The revised supporting files and current five-figure sequence are in [supplementary/](supplementary/README.md). S2 includes the new post hoc budget analyses and the fixed-scene expert evaluation: 450 episodes across five sets, evaluated once per scene with no training or tuning. All five sets had 100% observed expert success. These descriptive reference measurements do not alter the original learned-policy estimates, confidence intervals or inference boundaries. The original default run_checks.py continues to validate the v1.0.0 analyses; supplementary/README.md gives the additional entry points.
 
+## v1.1.1 reporting clarifications
+
+S1 now includes archived cached-expert-action means for E14 and E18, three exploratory E18 training-duration effect contrasts with pointwise 95% intervals, and supporting-task source-provenance limits. S2 clarifies version documentation and updates its manifest; its numerical records and code are unchanged. No additional training or expert evaluation was performed. Original estimates, interval endpoints and all five figures are unchanged.
+
 ## Release status
 
-Current release: [v1.1.0](https://github.com/xinyu3630-oss/acquisition-preferences/releases/tag/v1.1.0). Archived version DOI: [10.5281/zenodo.24851308](https://doi.org/10.5281/zenodo.24851308). Cite this version-specific DOI for the revised supporting materials and expert evaluation. Citation metadata are in `CITATION.cff`; Zenodo metadata are in `.zenodo.json`. The Zenodo license category summarizes the separate licenses described above.
+Current release: [v1.1.1](https://github.com/xinyu3630-oss/acquisition-preferences/releases/tag/v1.1.1). The version-specific Zenodo DOI will be added after automatic archiving completes. The preceding v1.1.0 archive remains available at [10.5281/zenodo.24851308](https://doi.org/10.5281/zenodo.24851308); that DOI identifies the preceding supporting files. Citation metadata are in `CITATION.cff`; Zenodo metadata are in `.zenodo.json`. The Zenodo license category summarizes the separate licenses described above.
 
 Repository: [https://github.com/xinyu3630-oss/acquisition-preferences](https://github.com/xinyu3630-oss/acquisition-preferences).
 
