@@ -1,6 +1,6 @@
-# Revised supporting materials (v1.1.0)
+# Revised supporting materials (v1.1.1)
 
-S1_File.docx contains the complete results and statistical details, including Table I with the post hoc scripted-expert evaluation. S2_File.zip is the matching numerical supplement; S2/ is its byte-identical extracted content for browsing. The current submission files were copied on 5 December 2026. The manuscript is an unpublished draft; this code-and-data release does not imply publication or acceptance.
+S1_File.docx contains the complete results and statistical details, including Table I with the post hoc scripted-expert evaluation. S2_File.zip is the matching numerical supplement; S2/ is its byte-identical extracted content for browsing. The final minor-revision submission files were copied on 5 December 2026. S1 adds archived cached-action means and duration-effect contrasts and clarifies source provenance. S2 changes documentation and its manifest only; all numerical records and analysis code remain unchanged. The manuscript is an unpublished draft; this code-and-data release does not imply publication or acceptance.
 
 ## Expert reference evaluation
 
@@ -25,7 +25,7 @@ S2 also contains the revision's post hoc budget contrasts, paired matrices, dedu
 python supplementary/S2/reproduce_budget_analysis.py --out /path/to/new-budget-results.csv
 ```
 
-Existing outputs are refused. Original estimates and intervals remain unchanged. S2's statements that the new files are absent from the v1.0.0 deposit describe that fixed historical version; the files are included in v1.1.0.
+Existing outputs are refused. Original estimates and intervals remain unchanged. The fixed v1.0.0 archive excludes the expanded supplement. Version 1.1.0 introduced it; v1.1.1 carries the reporting clarifications described above. The reference to a submission copy in S2 identifies this documentation revision relative to v1.1.0.
 
 ## Five-figure sequence
 
