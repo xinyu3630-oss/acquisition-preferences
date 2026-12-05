@@ -74,10 +74,10 @@ S1 now includes archived cached-expert-action means for E14 and E18, three explo
 
 ## Release status
 
-Current release: [v1.1.1](https://github.com/xinyu3630-oss/acquisition-preferences/releases/tag/v1.1.1). The version-specific Zenodo DOI will be added after automatic archiving completes. The preceding v1.1.0 archive remains available at [10.5281/zenodo.24851308](https://doi.org/10.5281/zenodo.24851308); that DOI identifies the preceding supporting files. Citation metadata are in `CITATION.cff`; Zenodo metadata are in `.zenodo.json`. The Zenodo license category summarizes the separate licenses described above.
+Current release: [v1.1.1](https://github.com/xinyu3630-oss/acquisition-preferences/releases/tag/v1.1.1). Archived at [10.5281/zenodo.24858561](https://doi.org/10.5281/zenodo.24858561). The preceding v1.1.0 archive remains available at [10.5281/zenodo.24851308](https://doi.org/10.5281/zenodo.24851308); that DOI identifies the preceding supporting files. Citation metadata are in `CITATION.cff`; Zenodo metadata are in `.zenodo.json`. The Zenodo license category summarizes the separate licenses described above.
 
 Repository: [https://github.com/xinyu3630-oss/acquisition-preferences](https://github.com/xinyu3630-oss/acquisition-preferences).
 
-Code is licensed under MIT; data, figures and narrative documentation under CC BY 4.0, as specified above. The fixed v1.0.0 archive is available at [doi:10.5281/zenodo.24775089](https://doi.org/10.5281/zenodo.24775089). This DOI identifies v1.0.0 only; the new supplementary files are distributed with v1.1.0. The documented missing-array/model boundaries still apply. Submission declarations remain separate.
+Code is licensed under MIT; data, figures and narrative documentation under CC BY 4.0, as specified above. The fixed v1.0.0 archive is available at [doi:10.5281/zenodo.24775089](https://doi.org/10.5281/zenodo.24775089). This DOI identifies v1.0.0 only; the supplementary files were introduced in v1.1.0 and clarified in v1.1.1. The documented missing-array/model boundaries still apply. Submission declarations remain separate.
 
 Codex assisted with packaging, analysis entry points and documentation. Numerical outputs retain their source provenance and validation records. The manuscript's author-confirmed AI assistance statement remains separate.
